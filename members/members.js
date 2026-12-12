@@ -81,6 +81,18 @@ const SortOrderInput =
 
 const IsActiveInput =
     document.getElementById("isActiveInput");
+const TimeZoneInput =
+    document.getElementById("timeZoneInput");
+
+function PopulateTimeZones(selected) {
+    const zones = typeof Intl.supportedValuesOf === "function" ? Intl.supportedValuesOf("timeZone") : ["Asia/Taipei","Asia/Kolkata","Asia/Ho_Chi_Minh","Asia/Jakarta","Asia/Tokyo","Europe/Istanbul","UTC"];
+    TimeZoneInput.innerHTML = "";
+    const unset = document.createElement("option");
+    unset.value = ""; unset.textContent = "未設定"; TimeZoneInput.appendChild(unset);
+    if (selected && !zones.includes(selected)) zones.push(selected);
+    zones.forEach(function(zone) { const option = document.createElement("option"); option.value = zone; option.textContent = zone; TimeZoneInput.appendChild(option); });
+    TimeZoneInput.value = selected || "";
+}
 
 const EditorMessage =
     document.getElementById("editorMessage");
@@ -384,7 +396,7 @@ async function LoadMembers() {
             await SupabaseClient
                 .from("members")
                 .select(
-                    "id, game_name, is_active, sort_order"
+                    "id, game_name, is_active, sort_order, time_zone"
                 )
                 .order("sort_order", {
                     ascending: true
@@ -581,6 +593,7 @@ function OpenNewMemberEditor() {
         String(nextSortOrder);
 
     IsActiveInput.checked = true;
+    PopulateTimeZones("");
 
     SetEditorEnabled(true);
     ClearMessage(EditorMessage);
@@ -609,6 +622,7 @@ function OpenMemberEditor(member) {
 
     IsActiveInput.checked =
         member.is_active;
+    PopulateTimeZones(member.time_zone || "");
 
     SetEditorEnabled(IsAdmin());
     ClearMessage(EditorMessage);
@@ -622,6 +636,7 @@ function SetEditorEnabled(enabled) {
     GameNameInput.disabled = !enabled;
     SortOrderInput.disabled = !enabled;
     IsActiveInput.disabled = !enabled;
+    TimeZoneInput.disabled = !enabled;
 
     SaveMemberButton.classList.toggle(
         "hidden",
@@ -724,7 +739,8 @@ async function SaveMember() {
                         game_name: gameName,
                         sort_order: sortOrder,
                         is_active:
-                            IsActiveInput.checked
+                            IsActiveInput.checked,
+                        time_zone: TimeZoneInput.value || null
                     })
                     .eq("id", memberId)
                     .select(
@@ -739,7 +755,8 @@ async function SaveMember() {
                         game_name: gameName,
                         sort_order: sortOrder,
                         is_active:
-                            IsActiveInput.checked
+                            IsActiveInput.checked,
+                        time_zone: TimeZoneInput.value || null
                     })
                     .select(
                         "id, game_name, is_active, sort_order"
