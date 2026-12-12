@@ -9,11 +9,11 @@
 #custom-splash{position:fixed;inset:0;background:#fff8ef;display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:99999;transition:opacity .45s ease}.splash-icon{width:120px;height:120px;border-radius:25px;box-shadow:0 4px 15px rgba(0,0,0,.1);margin-bottom:20px;object-fit:cover}.splash-loader{width:30px;height:30px;border:3px solid #ccc;border-top-color:#e58a4f;border-radius:50%;animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.splash-text{margin-top:15px;color:#666;font-weight:700}
 @media(max-width:600px){.top{align-items:flex-start}.actions{max-width:72%;gap:6px}.actions select{max-width:130px}.top-install-btn{padding:6px 9px}.internal-actions{width:100%}.internal-btn{flex:1;min-width:0}}
 </style>
-</head>
+<link rel="stylesheet" href="sunrise-back.css?v=20261213-1"></head>
 <body>
 <div id="custom-splash"><img id="splashImage" class="splash-icon" alt="Sunrisers"><div class="splash-loader"></div><p class="splash-text">Loading Strategy...</p></div>
 <main class="wrap">
-<div class="top"><a href="index.html" data-i18n="sunV2.back">← Back to Management</a><div class="actions"><button id="installBtn" class="top-install-btn" type="button">📲 Install</button><select data-language-select aria-label="Language" onchange="ChangeSunriseLanguage(this.value)"><option value="">Language</option><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="ja">日本語</option></select></div></div>
+<div class="top"><a class="sunrise-back-link" href="index.html" data-i18n="sunV2.back">← Back to Management</a><div class="actions"><button id="installBtn" class="top-install-btn" type="button">📲 Install</button><select data-language-select aria-label="Language" onchange="ChangeSunriseLanguage(this.value)"><option value="">Language</option><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="ja">日本語</option></select></div></div>
 <div class="box"><h3 data-i18n="sunV2.internal">🏠 Sunrise Internal</h3><div class="inner-duty"><div class="inner-line"><strong data-i18n="sunV2.duty">On Duty:</strong> <span id="dutyList" class="duty">Loading...</span></div><div class="inner-line"><strong data-i18n="sunV2.train">Train Driver:</strong> <span id="trainDriver" class="duty">Loading...</span></div><div class="internal-actions"><a id="internalRosterLink" class="internal-btn settings-btn" href="duty-settings/">Internal Roster Settings</a></div></div></div>
 <div class="box"><h3 data-i18n="sunV2.zoneTitle">🔴 Red Star Zone Info</h3><div id="zone">Loading...</div></div>
 <div class="box"><h3 data-i18n="sunV2.strategyTitle">📅 7-Day Strategy</h3><div id="strategy">Loading...</div></div>
