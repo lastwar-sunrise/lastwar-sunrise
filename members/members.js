@@ -83,16 +83,88 @@ const IsActiveInput =
     document.getElementById("isActiveInput");
 const TimeZoneInput =
     document.getElementById("timeZoneInput");
+const CountryInput =
+    document.getElementById("countryInput");
+const RegionInput =
+    document.getElementById("regionInput");
+const TimeZoneRegionField =
+    document.getElementById("timeZoneRegionField");
+
+const TimeZoneCountries = [
+    { code:"tw", name:"台灣", zones:[{ name:"台灣", value:"Asia/Taipei" }] },
+    { code:"in", name:"印度", zones:[{ name:"印度", value:"Asia/Kolkata" }] },
+    { code:"vn", name:"越南", zones:[{ name:"越南", value:"Asia/Ho_Chi_Minh" }] },
+    { code:"ph", name:"菲律賓", zones:[{ name:"菲律賓", value:"Asia/Manila" }] },
+    { code:"my", name:"馬來西亞", zones:[{ name:"馬來西亞", value:"Asia/Kuala_Lumpur" }] },
+    { code:"sg", name:"新加坡", zones:[{ name:"新加坡", value:"Asia/Singapore" }] },
+    { code:"hk", name:"香港", zones:[{ name:"香港", value:"Asia/Hong_Kong" }] },
+    { code:"th", name:"泰國", zones:[{ name:"泰國", value:"Asia/Bangkok" }] },
+    { code:"tr", name:"土耳其", zones:[{ name:"土耳其", value:"Europe/Istanbul" }] },
+    { code:"mm", name:"緬甸", zones:[{ name:"緬甸", value:"Asia/Yangon" }] },
+    { code:"jp", name:"日本", zones:[{ name:"日本", value:"Asia/Tokyo" }] },
+    { code:"id", name:"印尼", zones:[{ name:"西部（雅加達）", value:"Asia/Jakarta" },{ name:"中部（望加錫）", value:"Asia/Makassar" },{ name:"東部（查亞普拉）", value:"Asia/Jayapura" }] },
+    { code:"au", name:"澳洲", zones:[{ name:"西部（伯斯）", value:"Australia/Perth" },{ name:"中部（阿德雷德）", value:"Australia/Adelaide" },{ name:"東部（雪梨）", value:"Australia/Sydney" }] }
+];
 
 function PopulateTimeZones(selected) {
-    const zones = Array.from(new Set((typeof Intl.supportedValuesOf === "function" ? Intl.supportedValuesOf("timeZone") : []).concat(["Asia/Taipei","Asia/Kolkata","Asia/Ho_Chi_Minh","Asia/Jakarta","Asia/Tokyo","Asia/Bangkok","Asia/Kathmandu","Asia/Manila","Europe/Istanbul","Australia/Sydney","America/Los_Angeles","UTC"])));
-    TimeZoneInput.innerHTML = "";
+    CountryInput.innerHTML = "";
     const unset = document.createElement("option");
-    unset.value = ""; unset.textContent = "未設定"; TimeZoneInput.appendChild(unset);
-    if (selected && !zones.includes(selected)) zones.push(selected);
-    zones.forEach(function(zone) { const option = document.createElement("option"); option.value = zone; option.textContent = zone; TimeZoneInput.appendChild(option); });
-    TimeZoneInput.value = selected || "";
+    unset.value = "";
+    unset.textContent = "選擇國家／地區";
+    CountryInput.appendChild(unset);
+    let selectedCountry = TimeZoneCountries.find(function (country) {
+        return country.zones.some(function (zone) { return zone.value === selected; });
+    });
+    if (selectedCountry) {
+        CountryInput.value = selectedCountry.code;
+    } else if (selected) {
+        selectedCountry = { code:"__saved", name:"其他（保留原時區）", zones:[{ name:selected, value:selected }] };
+        const savedOption = document.createElement("option");
+        savedOption.value = selectedCountry.code;
+        savedOption.textContent = selectedCountry.name;
+        CountryInput.appendChild(savedOption);
+        CountryInput.value = selectedCountry.code;
+    }
+    TimeZoneCountries.forEach(function (country) {
+        const option = document.createElement("option");
+        option.value = country.code;
+        option.textContent = country.name;
+        CountryInput.appendChild(option);
+    });
+    if (selectedCountry && selectedCountry.code !== "__saved") CountryInput.value = selectedCountry.code;
+    PopulateTimeZoneRegions(selectedCountry, selected || "");
 }
+
+function PopulateTimeZoneRegions(country, selected) {
+    RegionInput.innerHTML = "";
+    if (!country) {
+        TimeZoneRegionField.classList.add("hidden");
+        TimeZoneInput.value = "";
+        return;
+    }
+    if (country.zones.length <= 1) {
+        TimeZoneRegionField.classList.add("hidden");
+        TimeZoneInput.value = country.zones[0].value;
+        return;
+    }
+    TimeZoneRegionField.classList.remove("hidden");
+    country.zones.forEach(function (zone) {
+        const option = document.createElement("option");
+        option.value = zone.value;
+        option.textContent = zone.name;
+        RegionInput.appendChild(option);
+    });
+    RegionInput.value = country.zones.some(function (zone) { return zone.value === selected; }) ? selected : country.zones[0].value;
+    TimeZoneInput.value = RegionInput.value;
+}
+
+CountryInput.addEventListener("change", function () {
+    const country = TimeZoneCountries.find(function (item) { return item.code === CountryInput.value; });
+    PopulateTimeZoneRegions(country, "");
+});
+RegionInput.addEventListener("change", function () {
+    TimeZoneInput.value = RegionInput.value;
+});
 
 const EditorMessage =
     document.getElementById("editorMessage");
@@ -636,7 +708,8 @@ function SetEditorEnabled(enabled) {
     GameNameInput.disabled = !enabled;
     SortOrderInput.disabled = !enabled;
     IsActiveInput.disabled = !enabled;
-    TimeZoneInput.disabled = !enabled;
+    CountryInput.disabled = !enabled;
+    RegionInput.disabled = !enabled;
 
     SaveMemberButton.classList.toggle(
         "hidden",
