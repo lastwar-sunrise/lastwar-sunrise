@@ -85,7 +85,7 @@ const TimeZoneInput =
     document.getElementById("timeZoneInput");
 
 function PopulateTimeZones(selected) {
-    const zones = typeof Intl.supportedValuesOf === "function" ? Intl.supportedValuesOf("timeZone") : ["Asia/Taipei","Asia/Kolkata","Asia/Ho_Chi_Minh","Asia/Jakarta","Asia/Tokyo","Europe/Istanbul","UTC"];
+    const zones = Array.from(new Set((typeof Intl.supportedValuesOf === "function" ? Intl.supportedValuesOf("timeZone") : []).concat(["Asia/Taipei","Asia/Kolkata","Asia/Ho_Chi_Minh","Asia/Jakarta","Asia/Tokyo","Asia/Bangkok","Asia/Kathmandu","Asia/Manila","Europe/Istanbul","Australia/Sydney","America/Los_Angeles","UTC"])));
     TimeZoneInput.innerHTML = "";
     const unset = document.createElement("option");
     unset.value = ""; unset.textContent = "未設定"; TimeZoneInput.appendChild(unset);
