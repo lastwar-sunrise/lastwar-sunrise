@@ -17,6 +17,6 @@
   ],
   "start_url": "new_sunrisers.html",
   "display": "standalone",
-  "background_color": "#f0f2f5",
-  "theme_color": "#1a73e8"
+  "background_color": "#fff8ef",
+  "theme_color": "#fff8ef"
 }

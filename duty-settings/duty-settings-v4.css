@@ -25,3 +25,9 @@ details.box{overflow:hidden;padding:0}details.box>summary{position:relative;curs
 .replacement-controls button{min-height:38px;padding:7px 10px;background:#f7e6d3;border-color:#d8aa7e;color:#4a3020}
 .replacement-controls button:hover:not(:disabled){background:#f4dcc0}
 @media(max-width:480px){.replacement-controls{grid-template-columns:minmax(0,1fr)}.replacement-controls button{width:100%}}
+
+/* Match mobile browser and system bars to the Sunrisers page */
+html,body{background-color:#fff8ef}
+.wrap{padding-top:calc(24px + env(safe-area-inset-top,0px));padding-bottom:calc(50px + env(safe-area-inset-bottom,0px))}
+@media(max-width:760px){.wrap{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:calc(34px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:480px){.wrap{padding-top:calc(9px + env(safe-area-inset-top,0px));padding-bottom:calc(34px + env(safe-area-inset-bottom,0px))}}
