@@ -1,3 +1,20 @@
-/* Shared Sunrisers color for return-navigation links. */
-a.sunrise-back-link{color:#a9592d!important}
-a.sunrise-back-link.back{background:#e58a4f!important;color:#fff!important}
+/* Shared Sunrisers return-navigation button theme. */
+a.sunrise-back-link{
+ display:inline-flex!important;
+ align-items:center;
+ gap:6px;
+ min-height:36px;
+ padding:7px 12px!important;
+ border:1px solid #a9592d!important;
+ border-radius:10px!important;
+ background:#a9592d!important;
+ color:#fff!important;
+ text-decoration:none!important;
+ font-weight:800;
+}
+a.sunrise-back-link:hover,
+a.sunrise-back-link:focus-visible{
+ border-color:#874321!important;
+ background:#874321!important;
+ color:#fff!important;
+}
