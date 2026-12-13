@@ -41,3 +41,5 @@ html,body{background-color:#fff8ef}
 .swap-notice:empty{display:none}
 :root{color-scheme:light}
 @media(max-width:480px){.swap-controls{grid-template-columns:minmax(0,1fr)}.swap-controls button{width:100%}}
+
+#clearWeekV4.danger-action{background:#b9473e!important;border-color:#96352e!important;color:#fff!important}#clearWeekV4.danger-action:hover:not(:disabled){background:#96352e!important;border-color:#812b25!important}
