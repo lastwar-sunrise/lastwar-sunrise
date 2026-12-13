@@ -16,7 +16,7 @@
         style.id="sunrise-global-ui-style";
         style.textContent=`
             .language-selector>span,.language-wrap>span,.train-language-selector>span{display:none!important}
-            .sunrise-back-button{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;padding:7px 13px!important;border:0!important;border-radius:11px!important;background:#1a73e8!important;color:#fff!important;text-decoration:none!important;font:700 13px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif!important;box-shadow:0 2px 7px rgba(0,0,0,.16);white-space:nowrap;transition:transform .15s ease,box-shadow .15s ease}
+            .sunrise-back-button{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;padding:7px 13px!important;border:0!important;border-radius:11px!important;background:#a9592d!important;color:#fff!important;text-decoration:none!important;font:700 13px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif!important;box-shadow:0 2px 7px rgba(0,0,0,.16);white-space:nowrap;transition:transform .15s ease,box-shadow .15s ease}
             .sunrise-back-button:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(0,0,0,.2);text-decoration:none!important}
             .sunrise-extra-back{margin:8px 0 8px 8px}
             @media(max-width:600px){.sunrise-back-button{min-height:33px;padding:6px 9px!important;font-size:12px!important}.sunrise-extra-back{margin:6px 0 6px 6px}}
