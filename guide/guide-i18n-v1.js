@@ -3,7 +3,7 @@ window.SunriseGuideI18n={
 en:{
 "base-upgrade":{
 title:"Base Upgrade Priority",category:"Getting Started & Growth",scope:"General / HQ 1–35",
-va:`<h2>⚡ Follow VA</h2>
+va:`<h2>⚡ Recommended for Sunrisers</h2>
 <div class="do-box"><strong>Core rule: prioritize HQ; only upgrade other buildings when necessary.</strong><p>Do not level every building evenly just to raise displayed Power. Building resources should go to HQ progression first. Only use spare build queues on resource buildings or other non-essential buildings when you have enough resources.</p></div>
 <h3>HQ 1–24</h3>
 <ol><li>At each HQ level, only upgrade the buildings required for the next HQ level.</li><li>Use spare build queues to gradually bring Gold Mines, Iron Mines, and Farmland close to your current HQ level.</li></ol>
@@ -35,7 +35,7 @@ detail:`<h2>📖 Details</h2>
 },
 "hero-squad":{
 title:"Hero & Main Squad Investment",category:"Heroes & Squads",scope:"General; hero meta changes by season",
-va:`<h2>⚡ Follow VA</h2>
+va:`<h2>⚡ Recommended for Sunrisers</h2>
 <div class="do-box"><strong>Remember first: concentrate all major resources in Squad 1.</strong><p>For most Sunrisers members at the current stage, Tank should remain the main development path. Unless you have a specific need, do not split hero shards, Skill Medals, gear, Exclusive Weapon resources, or other major resources into Aircraft or Missile squads. Ask R4 if you need a different squad route.</p></div>
 <h3>First understand PvE and PvP</h3>
 <p><strong>PvE = fighting monsters.</strong> This includes World Bosses, alliance bosses, stages, monster events, and damage events.</p>
@@ -81,7 +81,7 @@ detail:`<h2>📖 Details</h2>
 },
 "research":{
 title:"Research Priority",category:"Tech & Research",scope:"General; adjust by HQ stage",
-va:`<h2>⚡ Follow VA</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
+va:`<h2>⚡ Recommended for Sunrisers</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
 quick:`<h2>🌐 Follow Online Guides</h2>
 <div class="do-box"><ol><li><strong>Never leave the research queue idle.</strong></li><li>Early: construction speed, research speed, necessary economy research, and the next troop tier.</li><li>Mid: troop tiers, march size, and combat research for your main troop type.</li><li>Late: main combat tech, Special Forces / seasonal tech, and unlock-oriented research.</li><li>Use Valor Badges and large research speedups on the Alliance Duel tech day whenever possible.</li></ol></div>
 <div class="avoid-box"><strong>Avoid</strong><ul><li>Leaving Tech Center idle for long periods.</li><li>Spending heavily on low-impact combat branches too early while growth-speed research falls behind.</li><li>Choosing research only by displayed Power instead of troop, HQ, and seasonal unlock requirements.</li></ul></div>`,
@@ -92,7 +92,7 @@ detail:`<h2>📖 Details</h2>
 },
 "alliance-duel":{
 title:"Alliance Duel VS: Weekly Resource Planning",category:"Alliance Play",scope:"General; use your server's current in-game schedule",
-va:`<h2>⚡ Follow VA</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
+va:`<h2>⚡ Recommended for Sunrisers</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
 quick:`<h2>🌐 Follow Online Guides</h2>
 <div class="do-box"><strong>Core rule: save normally, spend on the matching day.</strong>
 <ul><li><strong>Sunday:</strong> stack Radar tasks and send gatherers so they return after reset.</li><li><strong>Construction day:</strong> claim building completions and use construction speedups.</li><li><strong>Tech day:</strong> use research speedups, Valor Badges, and Drone Component chests.</li><li><strong>Hero day:</strong> use Hero EXP, shards, Skill Medals, and recruitment tickets.</li><li><strong>Mobilization / training day:</strong> train and promote troops, concentrating major speedups.</li><li><strong>Kill day:</strong> lower-power players should prioritize shields and avoiding troop losses.</li></ul></div>
@@ -104,7 +104,7 @@ detail:`<h2>📖 Details</h2>
 },
 "rally":{
 title:"Alliance Exercise & Rally Efficiency",category:"Events",scope:"Alliance activities / rally basics",
-va:`<h2>⚡ Follow VA</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
+va:`<h2>⚡ Recommended for Sunrisers</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
 quick:`<h2>🌐 Follow Online Guides</h2>
 <div class="do-box"><ol><li>Recall gathering squads before the event so your main squad is available.</li><li>Pre-select 2–3 main rally leaders instead of deciding on the spot.</li><li>If an event allows many parallel rallies, let weak / single-hero squads start rallies while the strongest squad joins other rallies to increase total attack frequency.</li><li>Join rallies with high-tier troops and your strongest available squad; do not fill them with low-tier troops that reduce efficiency.</li><li>For PvP rallies, scout first, then check troop counters and whether the target has been reinforced.</li></ol></div>`,
 detail:`<h2>📖 Details</h2>
@@ -114,7 +114,7 @@ detail:`<h2>📖 Details</h2>
 },
 "season4":{
 title:"S4 Evernight Isle: What to Know First",category:"Season Systems",scope:"Season 4: Evernight Isle",
-va:`<h2>⚡ Follow VA</h2><div class="do-box"><strong>This topic is not finished yet</strong><p>The Sunrisers field version will be added after the alliance actually experiences S4. For now, this page only presents publicly verified mechanics rather than presenting untested information as alliance advice.</p></div>`,
+va:`<h2>⚡ Recommended for Sunrisers</h2><div class="do-box"><strong>This topic is not finished yet</strong><p>The Sunrisers field version will be added after the alliance actually experiences S4. For now, this page only presents publicly verified mechanics rather than presenting untested information as alliance advice.</p></div>`,
 quick:`<h2>🌐 Follow Online Guides</h2>
 <div class="do-box"><ol><li><strong>Prioritize light.</strong> Lighthouse and Generators are central S4 systems; being in darkness applies production and march-related penalties.</li><li><strong>Raise Virus Resistance.</strong> It mainly comes from the Optoelectronic Lab and acts as an important gate for seasonal progression.</li><li><strong>Prepare for Blood Night.</strong> It creates fixed high-pressure windows that require alliance scheduling and defense preparation.</li><li><strong>Tactics Cards are a new S4 combat system.</strong> Do not judge them only by card Power; prepare loadouts for PvE, PvP, and your squad type.</li><li><strong>From around Week 4, Copper War / Copper Conquest becomes a key ranking system.</strong> Cities produce Copper, while Strongholds produce Stone; R4 should plan declarations and defense in advance.</li><li><strong>Do not assume T11 is available at the start of S4.</strong> Current public guides place the major T11 unlock path in the post-S4 off-season through the Armament Institute.</li></ol></div>
 <div class="avoid-box"><strong>Avoid</strong><ul><li>Staying outside effective light coverage for too long.</li><li>Ignoring the Optoelectronic Lab while focusing only on general combat Power.</li><li>Treating T11 as an objective that can be completed at the beginning of S4.</li><li>Entering Copper War based only on individual Power without following alliance objectives.</li></ul></div>`,
@@ -127,7 +127,7 @@ detail:`<h2>📖 Details</h2>
 },
 "combat":{
 title:"Formation & Troop Counters",category:"Combat Mechanics",scope:"General; full lineups vary by season meta",
-va:`<h2>⚡ Follow VA</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
+va:`<h2>⚡ Recommended for Sunrisers</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
 quick:`<h2>🌐 Follow Online Guides</h2>
 <div class="do-box"><ol><li>Standard five-hero formation: <strong>2 front + 3 back</strong>.</li><li>Put defensive / damage-soaking heroes in front; main damage and support usually stay in back.</li><li>Do not move a damage hero to the front just because their displayed Power is high.</li><li>Common counter cycle: Aircraft → Tank, Missile → Aircraft, Tank → Missile.</li><li>In PvP, check the opponent's troop type before choosing your squad; in PvE, your most developed main squad is often more practical.</li></ol></div>`,
 detail:`<h2>📖 Details</h2>
@@ -137,7 +137,7 @@ detail:`<h2>📖 Details</h2>
 },
 "diamonds":{
 title:"Diamonds & Shop Priorities",category:"Resources & Shops",scope:"General; especially F2P / light spenders",
-va:`<h2>⚡ Follow VA</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
+va:`<h2>⚡ Recommended for Sunrisers</h2><div class="do-box"><strong>Not finished yet</strong><p>This section will contain Sunrisers-specific recommendations after review.</p></div>`,
 quick:`<h2>🌐 Follow Online Guides</h2>
 <div class="do-box"><ol><li><strong>Secure 30 days of VIP first.</strong> A common price is around 10,000 diamonds.</li><li>Then use the VIP Store according to your needs for high-value items such as stamina, teleports, universal decoration materials, UR shards, and Drone-related resources.</li><li>Keep a diamond reserve instead of spending down to zero; events sometimes create high-value diamond exchange opportunities.</li><li>Directly using diamonds to finish buildings or research is usually poor value; prioritize speedups and use them during scoring events.</li></ol></div>
 <div class="avoid-box"><strong>Usually poor value</strong><ul><li>Buying basic Food / Iron / Gold directly.</li><li>Repeated stamina purchases without a purpose, since the cost rises.</li><li>Burning large amounts of diamonds just to finish a building immediately.</li></ul></div>`,
@@ -150,7 +150,7 @@ detail:`<h2>📖 Details</h2>
 vi:{
 "base-upgrade":{
 title:"Ưu tiên nâng cấp căn cứ",category:"Người mới & phát triển",scope:"Chung / HQ 1–35",
-va:`<h2>⚡ Theo VA</h2>
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2>
 <div class="do-box"><strong>Nguyên tắc cốt lõi: ưu tiên cấp HQ, các công trình khác chỉ nâng khi cần thiết.</strong><p>Đừng nâng đều mọi công trình chỉ để tăng Power hiển thị. Tài nguyên xây dựng nên ưu tiên cho tiến độ HQ; chỉ dùng hàng chờ xây dựng rảnh để nâng công trình tài nguyên hoặc công trình không bắt buộc khi tài nguyên cho phép.</p></div>
 <h3>HQ 1–24</h3>
 <ol><li>Mỗi cấp HQ chỉ nâng những công trình điều kiện cần cho HQ kế tiếp.</li><li>Hàng chờ xây dựng rảnh thì từng bước nâng Mỏ Vàng, Mỏ Sắt và Nông trại lên gần bằng cấp HQ hiện tại.</li></ol>
@@ -182,7 +182,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "hero-squad":{
 title:"Đầu tư anh hùng & đội chính",category:"Anh hùng & đội hình",scope:"Chung; meta anh hùng thay đổi theo mùa",
-va:`<h2>⚡ Theo VA</h2>
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2>
 <div class="do-box"><strong>Trước tiên hãy nhớ: dồn toàn bộ tài nguyên chính vào Đội 1.</strong><p>Ở giai đoạn hiện tại, phần lớn thành viên Sunrisers vẫn nên lấy đội Tank làm hướng phát triển chính. Nếu không có nhu cầu đặc biệt, đừng chia mảnh hero, Skill Medal, trang bị, tài nguyên Exclusive Weapon và các tài nguyên quan trọng sang đội Aircraft hoặc Missile. Nếu cần lộ trình đội khác, hãy hỏi R4.</p></div>
 <h3>Hiểu trước PvE và PvP</h3>
 <p><strong>PvE = đánh quái.</strong> Bao gồm World Boss, boss liên minh, ải, sự kiện đánh quái và sự kiện tính sát thương.</p>
@@ -228,7 +228,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "research":{
 title:"Ưu tiên nghiên cứu",category:"Công nghệ & nghiên cứu",scope:"Chung; điều chỉnh theo giai đoạn HQ",
-va:`<h2>⚡ Theo VA</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
 quick:`<h2>🌐 Theo hướng dẫn trên mạng</h2>
 <div class="do-box"><ol><li><strong>Không để hàng chờ nghiên cứu trống.</strong></li><li>Đầu game: tốc độ xây dựng, tốc độ nghiên cứu, kinh tế cần thiết và Tier quân kế tiếp.</li><li>Giữa game: Tier quân, quy mô hành quân và công nghệ chiến đấu của binh chủng chính.</li><li>Cuối game: công nghệ chiến đấu chính, Special Forces / công nghệ mùa và nghiên cứu mở khóa.</li><li>Ưu tiên dùng Valor Badges và lượng lớn tăng tốc nghiên cứu vào ngày công nghệ của Alliance Duel.</li></ol></div>
 <div class="avoid-box"><strong>Tránh</strong><ul><li>Để Tech Center rảnh quá lâu.</li><li>Đầu tư quá sớm vào nhánh chiến đấu ít tác động trong khi nghiên cứu tăng tốc phát triển bị tụt.</li><li>Chọn nghiên cứu chỉ theo Power tăng mà không nhìn điều kiện mở quân, HQ và mùa.</li></ul></div>`,
@@ -239,7 +239,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "alliance-duel":{
 title:"Alliance Duel VS: kế hoạch tài nguyên theo tuần",category:"Liên minh",scope:"Chung; lấy lịch hiện tại trong game làm chuẩn",
-va:`<h2>⚡ Theo VA</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
 quick:`<h2>🌐 Theo hướng dẫn trên mạng</h2>
 <div class="do-box"><strong>Cốt lõi: bình thường thì tích, đúng ngày mới dùng.</strong>
 <ul><li><strong>Chủ nhật:</strong> tích Radar và cho đội khai thác quay về sau reset.</li><li><strong>Ngày xây dựng:</strong> nhận hoàn thành công trình và dùng tăng tốc xây dựng.</li><li><strong>Ngày công nghệ:</strong> dùng tăng tốc nghiên cứu, Valor Badges và rương Drone Component.</li><li><strong>Ngày anh hùng:</strong> dùng Hero EXP, mảnh, Skill Medal và vé tuyển.</li><li><strong>Ngày động viên / huấn luyện:</strong> huấn luyện và thăng cấp quân, dồn lượng lớn tăng tốc.</li><li><strong>Ngày giết địch:</strong> người Power thấp nên ưu tiên Shield và tránh mất quân.</li></ul></div>
@@ -251,7 +251,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "rally":{
 title:"Alliance Exercise & hiệu quả rally",category:"Sự kiện",scope:"Hoạt động liên minh / rally cơ bản",
-va:`<h2>⚡ Theo VA</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
 quick:`<h2>🌐 Theo hướng dẫn trên mạng</h2>
 <div class="do-box"><ol><li>Gọi đội đang khai thác về trước sự kiện để đội chính sẵn sàng.</li><li>Chỉ định trước 2–3 người mở rally chính, tránh đến lúc bắt đầu mới quyết định.</li><li>Nếu sự kiện cho phép nhiều rally song song, dùng đội yếu / một hero để mở rally, còn đội mạnh nhất đi tham gia rally của người khác để tăng tần suất tấn công.</li><li>Tham gia rally bằng quân Tier cao và đội mạnh nhất có thể; đừng nhét quân Tier thấp làm giảm hiệu quả chung.</li><li>Với rally PvP, scout trước rồi kiểm tra khắc chế binh chủng và xem mục tiêu có viện quân hay chưa.</li></ol></div>`,
 detail:`<h2>📖 Chi tiết</h2>
@@ -261,7 +261,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "season4":{
 title:"S4 Evernight Isle: điều cần biết trước",category:"Mùa giải",scope:"Season 4: Evernight Isle",
-va:`<h2>⚡ Theo VA</h2><div class="do-box"><strong>Chủ đề này chưa hoàn thành</strong><p>Phiên bản thực chiến của Sunrisers sẽ được bổ sung sau khi liên minh thật sự trải nghiệm S4. Hiện tại chỉ trình bày các cơ chế công khai đã được đối chiếu, không biến thông tin chưa thử thành khuyến nghị liên minh.</p></div>`,
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2><div class="do-box"><strong>Chủ đề này chưa hoàn thành</strong><p>Phiên bản thực chiến của Sunrisers sẽ được bổ sung sau khi liên minh thật sự trải nghiệm S4. Hiện tại chỉ trình bày các cơ chế công khai đã được đối chiếu, không biến thông tin chưa thử thành khuyến nghị liên minh.</p></div>`,
 quick:`<h2>🌐 Theo hướng dẫn trên mạng</h2>
 <div class="do-box"><ol><li><strong>Ưu tiên ánh sáng.</strong> Lighthouse và Generator là hệ thống cốt lõi của S4; ở trong bóng tối sẽ chịu phạt về sản xuất, hành quân và các hoạt động liên quan.</li><li><strong>Tăng Virus Resistance.</strong> Chủ yếu đến từ Optoelectronic Lab và là một cổng tiến độ quan trọng của mùa.</li><li><strong>Chuẩn bị Blood Night.</strong> Đây là các khung giờ áp lực cao cố định cần liên minh sắp lịch và chuẩn bị phòng thủ.</li><li><strong>Tactics Cards là hệ thống chiến đấu mới của S4.</strong> Đừng chỉ nhìn Power của từng card; hãy chuẩn bị deck theo PvE / PvP và loại đội.</li><li><strong>Từ khoảng Tuần 4, Copper War / Copper Conquest trở thành trọng tâm xếp hạng.</strong> City tạo Copper, Stronghold tạo Stone; R4 cần lên kế hoạch tuyên chiến và phòng thủ trước.</li><li><strong>Đừng hiểu nhầm T11 có thể dùng ngay từ đầu S4.</strong> Các hướng dẫn công khai hiện tại đặt lộ trình mở T11 chính ở off-season sau S4 thông qua Armament Institute.</li></ol></div>
 <div class="avoid-box"><strong>Tránh</strong><ul><li>Ở ngoài vùng chiếu sáng hiệu quả quá lâu.</li><li>Bỏ qua Optoelectronic Lab và chỉ chăm Power chiến đấu thông thường.</li><li>Coi T11 là mục tiêu có thể hoàn thành ngay đầu S4.</li><li>Tham gia Copper War chỉ dựa vào Power cá nhân mà không theo mục tiêu liên minh.</li></ul></div>`,
@@ -274,7 +274,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "combat":{
 title:"Đội hình & khắc chế binh chủng",category:"Chiến đấu",scope:"Chung; đội hình hoàn chỉnh thay đổi theo meta mùa",
-va:`<h2>⚡ Theo VA</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
 quick:`<h2>🌐 Theo hướng dẫn trên mạng</h2>
 <div class="do-box"><ol><li>Đội 5 hero tiêu chuẩn: <strong>2 trước + 3 sau</strong>.</li><li>Hero phòng thủ / chịu sát thương ở hàng trước; DPS chính và hỗ trợ thường ở hàng sau.</li><li>Không đưa DPS lên hàng trước chỉ vì Power hiển thị cao.</li><li>Vòng khắc chế phổ biến: Aircraft → Tank, Missile → Aircraft, Tank → Missile.</li><li>Trong PvP, xem binh chủng đối thủ trước khi đổi đội; trong PvE, đội chính phát triển tốt nhất thường thực dụng hơn.</li></ol></div>`,
 detail:`<h2>📖 Chi tiết</h2>
@@ -284,7 +284,7 @@ detail:`<h2>📖 Chi tiết</h2>
 },
 "diamonds":{
 title:"Kim cương & ưu tiên cửa hàng",category:"Tài nguyên & cửa hàng",scope:"Chung; đặc biệt F2P / nạp ít",
-va:`<h2>⚡ Theo VA</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
+va:`<h2>⚡ Đề xuất cho Sunrisers</h2><div class="do-box"><strong>Chưa hoàn thành</strong><p>Phần khuyến nghị riêng cho Sunrisers sẽ được bổ sung sau khi rà soát.</p></div>`,
 quick:`<h2>🌐 Theo hướng dẫn trên mạng</h2>
 <div class="do-box"><ol><li><strong>Ưu tiên bảo đảm VIP 30 ngày.</strong> Giá thường gặp khoảng 10.000 kim cương.</li><li>Sau đó mua trong VIP Store theo nhu cầu: stamina, teleport, vật liệu trang trí đa dụng, mảnh UR, tài nguyên Drone và các món giá trị cao khác.</li><li>Giữ một lượng kim cương dự phòng, đừng tiêu về 0; đôi khi sự kiện có cửa sổ đổi kim cương lấy vật phẩm giá trị cao.</li><li>Dùng kim cương hoàn thành ngay xây dựng / nghiên cứu thường không đáng; ưu tiên tăng tốc và dùng trong thời điểm tính điểm sự kiện.</li></ol></div>
 <div class="avoid-box"><strong>Thường không đáng</strong><ul><li>Mua trực tiếp Food / Iron / Gold cơ bản.</li><li>Mua stamina lặp lại không có mục tiêu vì chi phí sẽ tăng.</li><li>Đốt nhiều kim cương chỉ để hoàn tất một công trình ngay lập tức.</li></ul></div>`,
@@ -297,7 +297,7 @@ detail:`<h2>📖 Chi tiết</h2>
 ja:{
 "base-upgrade":{
 title:"基地アップグレード優先順位",category:"初心者・成長",scope:"共通 / HQ 1–35",
-va:`<h2>⚡ VA に従う</h2>
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2>
 <div class="do-box"><strong>基本原則：HQを最優先し、他の建物は必要なものだけ上げる。</strong><p>表示戦力のために全建物を均等に上げない。建設資源はまずHQ進行に使い、建設枠が空いていて資源に余裕がある時だけ資源建物や非必須建物へ回す。</p></div>
 <h3>HQ 1–24</h3>
 <ol><li>各HQレベルでは、次のHQに必要な前提建物だけを上げる。</li><li>空いている建設枠で金鉱・鉄鉱・農場を現在のHQ付近まで少しずつ上げる。</li></ol>
@@ -329,7 +329,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "hero-squad":{
 title:"英雄と主力部隊への投資",category:"英雄・編成",scope:"共通・英雄metaはシーズンで変化",
-va:`<h2>⚡ VA に従う</h2>
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2>
 <div class="do-box"><strong>まず覚えること：主要資源はすべて第一部隊へ集中。</strong><p>現在のSunrisersの多くのメンバーはTank部隊を主軸にするのがおすすめ。特別な目的がなければ、英雄欠片、Skill Medal、装備、Exclusive Weapon資源などをAircraftやMissileへ分散しない。他部隊の攻略が必要ならR4へ相談。</p></div>
 <h3>まずPvEとPvPを理解</h3>
 <p><strong>PvE = モンスターを倒す。</strong>World Boss、同盟Boss、ステージ、モンスターイベント、ダメージイベントなど。</p>
@@ -375,7 +375,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "research":{
 title:"研究優先順位",category:"技術・研究",scope:"共通・HQ段階で調整",
-va:`<h2>⚡ VA に従う</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
 quick:`<h2>🌐 ネット攻略に従う</h2>
 <div class="do-box"><ol><li><strong>研究枠を空けない。</strong></li><li>序盤：建設速度、研究速度、必要経済、次Tier兵。</li><li>中盤：兵Tier、行軍容量、主兵種戦闘研究。</li><li>終盤：主力戦闘技術、Special Forces / シーズン技術、解放系研究。</li><li>Valor Badgesと大量研究加速は可能ならAlliance Duelの技術日に使う。</li></ol></div>
 <div class="avoid-box"><strong>避けること</strong><ul><li>Tech Centerを長時間空ける。</li><li>成長速度研究を遅らせたまま、序盤から影響の小さい戦闘枝へ大量投資する。</li><li>兵種・HQ・シーズン解放条件を見ず、表示Powerだけで研究を選ぶ。</li></ul></div>`,
@@ -386,7 +386,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "alliance-duel":{
 title:"Alliance Duel VS：週間資源計画",category:"同盟プレイ",scope:"共通・実際のゲーム内日程を優先",
-va:`<h2>⚡ VA に従う</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
 quick:`<h2>🌐 ネット攻略に従う</h2>
 <div class="do-box"><strong>基本：普段は貯め、対応する日に使う。</strong>
 <ul><li><strong>日曜：</strong>Radarを貯め、採集部隊がreset後に戻るよう調整。</li><li><strong>建設日：</strong>建物完了を受け取り、建設加速を使う。</li><li><strong>技術日：</strong>研究加速、Valor Badges、Drone Component箱。</li><li><strong>英雄日：</strong>Hero EXP、欠片、Skill Medal、募集券。</li><li><strong>動員/訓練日：</strong>兵士を訓練・昇格し、大量加速を集中。</li><li><strong>撃破日：</strong>低PowerプレイヤーはShieldと兵損失回避を優先。</li></ul></div>
@@ -398,7 +398,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "rally":{
 title:"同盟演習と集結効率",category:"イベント攻略",scope:"同盟イベント / 集結共通",
-va:`<h2>⚡ VA に従う</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
 quick:`<h2>🌐 ネット攻略に従う</h2>
 <div class="do-box"><ol><li>イベント前に採集部隊を戻し、主力部隊を使える状態にする。</li><li>主要な集結リーダーを2～3人事前に決め、現場で迷わない。</li><li>大量並列集結が可能なイベントでは、弱い隊 / 1英雄で集結開始、最強隊は他人の集結へ参加して総攻撃回数を増やす。</li><li>集結参加時は高Tier兵と使用可能な最強部隊を使い、低Tier兵で全体効率を落とさない。</li><li>PvP集結はまず偵察し、兵種相性と対象への増援を確認する。</li></ol></div>`,
 detail:`<h2>📖 詳細を見る</h2>
@@ -408,7 +408,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "season4":{
 title:"S4 Evernight Isle：最初に知ること",category:"シーズン",scope:"Season 4: Evernight Isle",
-va:`<h2>⚡ VA に従う</h2><div class="do-box"><strong>このテーマは未完成</strong><p>Sunrisers実戦版は実際にS4を経験してから追加します。現在は確認済みの公開メカニズムだけを掲載し、未実戦内容を同盟推奨として扱いません。</p></div>`,
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2><div class="do-box"><strong>このテーマは未完成</strong><p>Sunrisers実戦版は実際にS4を経験してから追加します。現在は確認済みの公開メカニズムだけを掲載し、未実戦内容を同盟推奨として扱いません。</p></div>`,
 quick:`<h2>🌐 ネット攻略に従う</h2>
 <div class="do-box"><ol><li><strong>光を優先。</strong>LighthouseとGeneratorがS4の中核で、暗闇では生産・行軍などにペナルティが入る。</li><li><strong>Virus Resistanceを上げる。</strong>主にOptoelectronic Labから得られ、シーズン進行の重要ゲートになる。</li><li><strong>Blood Nightに備える。</strong>固定時間の高負荷イベントで、同盟の時間調整と防衛準備が必要。</li><li><strong>Tactics CardsはS4の新戦闘システム。</strong>カードPowerだけを見ず、PvE / PvPと部隊タイプに合わせてデッキを準備する。</li><li><strong>Week 4頃からCopper War / Copper Conquestがランキングの重要要素。</strong>CityはCopper、StrongholdはStoneを生産し、R4は宣戦と防衛を事前計画する。</li><li><strong>T11をS4開始直後から使えると誤解しない。</strong>現在の公開攻略では主要なT11解放ルートはS4後off-seasonのArmament Instituteに置かれている。</li></ol></div>
 <div class="avoid-box"><strong>避けること</strong><ul><li>有効な光範囲外に長時間いる。</li><li>通常戦闘Powerだけを見てOptoelectronic Labを無視する。</li><li>T11をS4序盤ですぐ完成できる目標として扱う。</li><li>同盟目標を無視し、個人PowerだけでCopper Warへ参加する。</li></ul></div>`,
@@ -421,7 +421,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "combat":{
 title:"編成と兵種相性",category:"戦闘システム",scope:"共通・完全編成はシーズンmetaで変化",
-va:`<h2>⚡ VA に従う</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
 quick:`<h2>🌐 ネット攻略に従う</h2>
 <div class="do-box"><ol><li>標準5人編成は<strong>前2・後3</strong>。</li><li>防御型 / 承傷英雄は前列、主力火力と支援は基本後列。</li><li>Powerが高いという理由だけで火力英雄を前列へ置かない。</li><li>一般的な相性：Aircraft → Tank、Missile → Aircraft、Tank → Missile。</li><li>PvPでは相手兵種を見て部隊を選び、PvEでは完成度の高い主力部隊の方が実用的なことが多い。</li></ol></div>`,
 detail:`<h2>📖 詳細を見る</h2>
@@ -431,7 +431,7 @@ detail:`<h2>📖 詳細を見る</h2>
 },
 "diamonds":{
 title:"ダイヤとショップ優先度",category:"資源・ショップ",scope:"共通・特にF2P / 微課金",
-va:`<h2>⚡ VA に従う</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
+va:`<h2>⚡ Sunrisers向けのおすすめ</h2><div class="do-box"><strong>未完成</strong><p>Sunrisers向けの推奨内容はレビュー後に追加します。</p></div>`,
 quick:`<h2>🌐 ネット攻略に従う</h2>
 <div class="do-box"><ol><li><strong>まず30日VIPを確保。</strong>一般的な価格は約10,000ダイヤ。</li><li>その後VIP Storeで必要に応じてスタミナ、Teleport、共通装飾素材、UR欠片、Drone関連資源など高価値品を買う。</li><li>ダイヤを0まで使い切らず予備を残す。イベントで高価値交換の機会が出る場合がある。</li><li>建設/研究をダイヤで直接即完了するのは通常効率が悪い。加速を優先し、得点イベントのタイミングで使う。</li></ol></div>
 <div class="avoid-box"><strong>通常は効率が悪い</strong><ul><li>基本のFood / Iron / Goldを直接買う。</li><li>目的なくスタミナ購入を繰り返す。回数とともにコストが上がる。</li><li>建物を即完了するため大量ダイヤを使う。</li></ul></div>`,

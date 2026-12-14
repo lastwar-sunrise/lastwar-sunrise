@@ -2,7 +2,7 @@
 window.SunriseGuideContent={
 "base-upgrade":{
  title:"基地升級優先順序",category:"新手與成長",scope:"通用／HQ 1–35",confidence:"高",
- va:`<h2>⚡ 照著 VA 做</h2>
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2>
  <div class="do-box"><strong>核心原則：基地等級優先，其他建築只升必要的。</strong><p>不要為了帳面戰力平均升級所有建築。建築資源應優先拿來推進 HQ，只有在建造隊列空閒、資源有餘裕時，才處理資源建築或其他非必要建築。</p></div>
  <h3>HQ 1–24</h3>
  <ol><li>每個 HQ 等級，只升級「下一級 HQ 所要求的條件建築」。</li><li>其他空閒的建造隊列，用來將金礦、鐵礦、糧食等資源建築逐步提升到接近目前 HQ 等級。</li></ol>
@@ -19,8 +19,8 @@ window.SunriseGuideContent={
  <h3>HQ 34–35</h3>
  <ol><li>仍然只優先升級下一級 HQ 所要求的條件建築。</li><li>不再強制要求其他建築同步升級。</li><li>只有在資源充裕、而且不影響 HQ 35 與後續發展時，才利用空閒建造隊列將資源建築繼續提升至 <strong>Lv.31 以上</strong>。</li><li>可提升的資源建築包含：金礦、鐵礦、糧食、油井。</li></ol>
  <p><strong>為什麼這階段要更保守？</strong> HQ 34–35 的建築成本已經非常高。這時最容易發生的問題，就是看到建造隊列空著便隨手升級其他建築，結果下一個重要升級出現時反而缺資源。</p>
- <div class="avoid-box"><strong>VA 的判斷方式</strong><p>「有空的建造隊列」不代表「一定要拿來升東西」。如果資源不足，讓建造隊列暫時空著，也比把大量資源花在低優先度建築上更好。</p></div>
- <h3>VA 的整體原則</h3>
+ <div class="avoid-box"><strong>建議的判斷方式</strong><p>「有空的建造隊列」不代表「一定要拿來升東西」。如果資源不足，讓建造隊列暫時空著，也比把大量資源花在低優先度建築上更好。</p></div>
+ <h3>整體建議原則</h3>
  <ol><li><strong>第一順位：</strong>下一級 HQ 的必要條件建築。</li><li><strong>第二順位：</strong>目前階段的重要資源建築。</li><li><strong>第三順位：</strong>有剩餘資源才升其他建築。</li></ol>
  <p>不要因為建造隊列空著、某棟建築等級看起來太低，或只是想增加帳面戰力，就隨意消耗大量資源。對大多數 Sunrisers 成員來說，持續提升 HQ、解鎖更高階功能與兵種，通常比把整座基地平均升級更有效率。</p>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
@@ -39,7 +39,7 @@ window.SunriseGuideContent={
 },
 "hero-squad":{
  title:"英雄與主力隊伍怎麼投資",category:"英雄與隊伍",scope:"通用；英雄 meta 會隨賽季改變",confidence:"中高",
- va:`<h2>⚡ 照著 VA 做</h2>
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2>
  <div class="do-box"><strong>先記住：所有主要資源優先集中第一小隊。</strong><p>目前 Sunrisers 多數盟友仍建議先以坦克隊伍作為主要發展方向。如果沒有特殊需求，先不要把英雄碎片、技能勳章、裝備、專武等資源分散去養飛機隊或導彈隊；其他隊伍攻略需求可以再詢問 R4。</p></div>
  <h3>先看懂：PvE 與 PvP</h3>
  <p><strong>PvE = 打怪。</strong>包含世界 Boss、聯盟活動 Boss、關卡、各種打怪與傷害型活動。</p>
@@ -113,7 +113,7 @@ window.SunriseGuideContent={
 },
 "research":{
  title:"科技研究優先順序",category:"科技與研究",scope:"通用；依 HQ 階段調整",confidence:"中高",
- va:`<h2>⚡ 照著 VA 做</h2><div class="do-box"><strong>VA 版本尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，等 VA 逐篇補充。</p></div>`,
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2><div class="do-box"><strong>本區建議尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，待逐篇補充。</p></div>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
  <div class="do-box"><ol><li><strong>研究佇列不要空著。</strong></li><li>前期：建造速度、研究速度、必要經濟科技與下一階兵種。</li><li>中期：兵種階級、行軍容量、主兵種戰鬥科技。</li><li>後期：主力戰鬥科技、Special Forces／賽季科技、解鎖性研究。</li><li>Valor Badges 與大量研究加速，優先配合聯盟對決「科技」日。</li></ol></div>
  <div class="avoid-box"><strong>避免</strong><ul><li>研究中心長時間閒置。</li><li>很早就把大量資源丟進低影響的戰鬥支線，卻讓成長速度研究停滯。</li><li>只看「戰力增加」選研究，不看解鎖兵種、HQ 與賽季門檻。</li></ul></div>`,
@@ -128,7 +128,7 @@ window.SunriseGuideContent={
 },
 "alliance-duel":{
  title:"聯盟對決 VS：一週怎麼存資源",category:"聯盟玩法",scope:"通用；每日項目以你伺服器遊戲內畫面為準",confidence:"中高",
- va:`<h2>⚡ 照著 VA 做</h2><div class="do-box"><strong>VA 版本尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，等 VA 逐篇補充。</p></div>`,
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2><div class="do-box"><strong>本區建議尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，待逐篇補充。</p></div>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
  <div class="do-box"><strong>核心：平常存，對的日子再開。</strong>
  <ul><li><strong>週日：</strong>存雷達，派採集讓它跨 reset 回來。</li><li><strong>建造日：</strong>開建築完成、用建造加速。</li><li><strong>科技日：</strong>研究加速、Valor Badges、無人機組件箱。</li><li><strong>英雄日：</strong>英雄 EXP、碎片、技能勳章、招募票。</li><li><strong>動員／訓練日：</strong>訓練與升階部隊，大量加速集中用。</li><li><strong>殺敵日：</strong>弱戰力玩家以護盾與避免損兵為優先。</li></ul></div>
@@ -144,7 +144,7 @@ window.SunriseGuideContent={
 },
 "rally":{
  title:"軍演與集結：怎麼讓全盟打得更有效率",category:"活動攻略",scope:"聯盟活動／集結通用",confidence:"中",
- va:`<h2>⚡ 照著 VA 做</h2><div class="do-box"><strong>VA 版本尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，等 VA 逐篇補充。</p></div>`,
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2><div class="do-box"><strong>本區建議尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，待逐篇補充。</p></div>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
  <div class="do-box"><ol><li>活動前先把採集隊伍召回，確保主力隊可用。</li><li>指定 2–3 位主要集結手，避免現場才決定誰開。</li><li>若活動允許大量並行集結：<strong>弱隊／單英雄負責開集結，最強隊拿去加入別人的集結</strong>，提高整體出手頻率。</li><li>加入集結時用高階兵與最強可用隊伍，不要塞低階兵拖整體效果。</li><li>PvP 集結先偵察，再看兵種剋制與目標是否已增援。</li></ol></div>`,
  detail:`<h2>📖 看詳細</h2>
@@ -159,7 +159,7 @@ window.SunriseGuideContent={
 },
 "season4":{
  title:"S4 永夜島：最先要懂的事",category:"賽季系統",scope:"Season 4: Evernight Isle",confidence:"中高",
- va:`<h2>⚡ 照著 VA 做</h2><div class="do-box"><strong>此主題尚未完成</strong><p>S4 的 Sunrisers 實戰版本會等賽季實際進行後再補充；目前先提供已核對的公開機制，避免把未實戰內容寫成聯盟建議。</p></div>`,
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2><div class="do-box"><strong>此主題尚未完成</strong><p>S4 的 Sunrisers 實戰版本會等賽季實際進行後再補充；目前先提供已核對的公開機制，避免把未實戰內容寫成聯盟建議。</p></div>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
  <div class="do-box"><ol><li><strong>先顧光源。</strong>S4 的核心是 Lighthouse（燈塔）與 Generator（發電機）；處於黑暗會受到生產與行軍等懲罰。</li><li><strong>優先提升 Virus Resistance（病毒抗性）。</strong>主要來自 Optoelectronic Lab（光電實驗室），也是推進季節內容的重要門檻。</li><li><strong>注意 Blood Night（血夜）。</strong>它會在固定時段帶來高壓事件，聯盟需要事先安排在線與防守。</li><li><strong>Tactics Cards（戰術卡）是 S4 新戰鬥系統。</strong>不要只看單張戰力，要依 PvE / PvP 與隊伍類型準備卡組。</li><li><strong>Week 4 起 Copper War / Copper Conquest 成為排名重點。</strong>城市產 Copper，Stronghold 產 Stone；R4 需要提前做宣戰與防守規劃。</li><li><strong>T11 不要誤認為 S4 一開始就能用。</strong>公開資料顯示它是在 S4 後的 off-season 透過 Armament Institute 進一步解鎖。</li></ol></div>
  <div class="avoid-box"><strong>先避免</strong><ul><li>離開光照範圍太久。</li><li>忽略 Optoelectronic Lab，只顧一般戰力。</li><li>把 T11 當成 S4 週初就能直接完成的目標。</li><li>只靠個人戰力參與 Copper War，不配合同盟目標。</li></ul></div>`,
@@ -178,7 +178,7 @@ window.SunriseGuideContent={
 },
 "combat":{
  title:"戰鬥編成：前後排與兵種剋制",category:"戰鬥機制",scope:"通用；完整陣容依賽季 meta 調整",confidence:"中高",
- va:`<h2>⚡ 照著 VA 做</h2><div class="do-box"><strong>VA 版本尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，等 VA 逐篇補充。</p></div>`,
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2><div class="do-box"><strong>本區建議尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，待逐篇補充。</p></div>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
  <div class="do-box"><ol><li>標準五人隊：<strong>2 前排 + 3 後排</strong>。</li><li>防禦型／承傷英雄放前排；主輸出與輔助通常放後排。</li><li>不要因為某英雄戰力數字高，就把輸出手丟前排。</li><li>常見剋制：Aircraft → Tank、Missile → Aircraft、Tank → Missile。</li><li>PvP 先看對手兵種再換隊；PvE 則常常是你最成熟的主隊更實際。</li></ol></div>`,
  detail:`<h2>📖 看詳細</h2>
@@ -192,7 +192,7 @@ window.SunriseGuideContent={
 },
 "diamonds":{
  title:"鑽石與商店：哪些東西值得買",category:"資源與商店",scope:"通用；F2P／小課尤其適用",confidence:"中高",
- va:`<h2>⚡ 照著 VA 做</h2><div class="do-box"><strong>VA 版本尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，等 VA 逐篇補充。</p></div>`,
+ va:`<h2>⚡ 適合 Sunriser 的建議做法</h2><div class="do-box"><strong>本區建議尚未整理</strong><p>這一區會優先放 Sunrisers 實際可執行的建議；目前先保留位置，待逐篇補充。</p></div>`,
  quick:`<h2>🌐 照著網路攻略做</h2>
  <div class="do-box"><ol><li><strong>先確保 30 天 VIP。</strong>常見價格約 10,000 鑽。</li><li>VIP Store 再依需求買耐力、傳送、通用裝飾材料、UR 碎片／無人機相關資源等高價值項目。</li><li>保留一筆鑽石，不要每週花到 0；活動有時會出現鑽石換高價值道具的窗口。</li><li>直接用鑽石秒建築／研究通常不是好交易；優先用加速道具並配合活動得分。</li></ol></div>
  <div class="avoid-box"><strong>通常不划算</strong><ul><li>直接買基本食物／鐵／金幣。</li><li>無目的反覆補耐力，因為成本會上升。</li><li>為了立刻完成建築直接燒大量鑽石。</li></ul></div>`,
