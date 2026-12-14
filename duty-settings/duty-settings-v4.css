@@ -45,3 +45,5 @@ html,body{background-color:#fff8ef}
 #clearWeekV4.danger-action{background:#b9473e!important;border-color:#96352e!important;color:#fff!important}#clearWeekV4.danger-action:hover:not(:disabled){background:#96352e!important;border-color:#812b25!important}
 
 .toolbar{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:stretch}.week-toolbar-fields{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}.week-toolbar-fields label{flex:0 1 250px}.week-toolbar-actions{display:grid;grid-template-columns:minmax(0,320px);gap:9px}.week-toolbar-actions>button{width:100%}@media(max-width:760px){.week-toolbar-actions{grid-template-columns:minmax(0,1fr)}}
+
+.member-slot-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}.member-notice-copy{width:100%;justify-content:flex-start;overflow-wrap:anywhere}.member-notice-copy span:last-child{overflow-wrap:anywhere}
