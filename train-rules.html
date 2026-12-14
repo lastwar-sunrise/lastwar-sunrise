@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e58a4f"><title>Train Schedule and Check-in Rules | Sunrisers</title>
+<link rel="stylesheet" href="sunrise-back.css?v=20261214-3">
+<style>
+*{box-sizing:border-box}:root{--bg:#fff8ee;--card:#fff;--text:#33271f;--muted:#77685c;--line:#ead9c9;--accent:#a9592d;--soft:#fff0df}
+body{margin:0;background:linear-gradient(180deg,#fff8ee 0,#fffdf9 72%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+.shell{width:min(900px,calc(100% - 24px));margin:auto;padding:18px 0 42px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.back{display:inline-flex;align-items:center;min-height:36px;padding:7px 12px;border-radius:11px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;font-size:13px}
+.lang{min-height:36px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:6px 9px;color:var(--text)}
+.hero{background:linear-gradient(135deg,#fff 0,#fff3e4 100%);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 12px 30px rgba(108,73,48,.08);margin-bottom:14px}
+.eyebrow{font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(25px,5vw,34px);margin:7px 0 8px;line-height:1.2}.hero p{margin:0;color:var(--muted);line-height:1.65}
+.callout{margin-top:14px;padding:13px 15px;border-left:4px solid var(--accent);border-radius:10px;background:var(--soft);line-height:1.7}
+.email{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 22px rgba(108,73,48,.06);padding:clamp(17px,4vw,26px);margin:13px 0}
+.email h2{font-size:21px;margin:0 0 12px;color:var(--accent)}.subject{padding:11px 13px;background:#fff8f0;border:1px solid #f0dfce;border-radius:10px;margin:0 0 16px;line-height:1.6}
+.email p{line-height:1.8;margin:10px 0}.email ul,.email ol{line-height:1.8;padding-left:23px;margin:9px 0}.email li{padding:2px 0}.footer{color:var(--muted);font-size:12px;text-align:center;margin-top:18px}
+@media(max-width:560px){.shell{width:calc(100% - 18px);padding-top:10px}.topbar{gap:8px}.back{font-size:12px;padding:6px 9px}.lang{max-width:160px}.hero{padding:17px;border-radius:18px}.email{border-radius:15px}}
+</style>
+</head>
+<body><main class="shell">
+<div class="topbar"><a class="back sunrise-back-link" href="new_sunrisers.html" id="back">‹‹ Back to Management</a><select id="lang" class="lang" aria-label="Language"><option value="en">English</option><option value="zh-TW">繁體中文</option><option value="vi">Tiếng Việt</option><option value="ja">日本語</option></select></div>
+<header class="hero"><div class="eyebrow">Sunrise Alliance · Server 1784</div><h1 id="pageTitle"></h1><p id="pageDesc"></p><div class="callout" id="advanceNote"></div></header>
+<section class="email"><h2 id="mail1Title"></h2><p class="subject" id="subject1"></p><div id="body1"></div></section>
+<section class="email"><h2 id="mail2Title"></h2><p class="subject" id="subject2"></p><div id="body2"></div></section>
+<div class="footer" id="footer"></div>
+</main>
+<script>
+(function(){
+const content={
+"zh-TW":{
+back:"‹‹ 返回管理中心",title:"火車排班與報到規則",desc:"以下兩封信說明火車排班調整、新制度預告、成員報到方式與操作規則。",advance:"重要提醒：週日收到的私訊是下週排班預告，不代表週日當天要開火車。請以私訊列出的實際駕駛日期為準。",
+mail1:"第一封：調整原因與排班方式",subject1:"主旨：火車排班方式調整與新制預告",
+body1:`<p>各位成員好：</p>
+<p>我們盟內多數成員平時都有工作，R4 也有自己的工作與生活安排，不一定能長時間守著訊息反覆確認。近期火車改為每天兩班後，排班和聯絡工作增加；有時需要多次聯絡、等待回覆才能確認是否能出車，R4 因此需要投入不少時間追蹤與調整。</p>
+<p>為了讓大家提早掌握班次，也讓排班流程更順暢，火車排班方式將調整如下：</p>
+<ul><li>週一至週五：從 VS 分數達標的成員中抽選 10 位，依抽選順序安排每天兩個班次。</li><li>週六：由當週兩位 R4 值日生負責。</li><li>週日：由 MVP #1 與 MVP #2（SVP）負責。</li></ul>
+<p>本週會作為新制的預告週，仍由值日生每天逐一通知與確認。本週結束後，將按照新規則轉為報到制，請大家務必珍惜駕駛火車的資格。</p>
+<p>新制開始後，每週日抽選完成，由下週值日 R4 於週日『預先』私訊取得下週火車駕駛資格的 14 位成員，告知各自的駕駛日期、班次及依個人時區換算的指定時間，並公布當週名單。</p>
+<p>請特別留意：週日收到的私訊是『下週排班預告』，不是通知你在收到訊息當天開火車。私訊中列出的日期才是你的實際駕駛日期。收到訊息後，請回覆確認已收到安排；回覆收到只代表確認訊息，不代表完成當天報到。報到須在排定日期的指定時段內，依照第二封郵件的說明完成。</p>
+<p>詳細排班資訊請參閱我們的聯盟內務頁面：<a href="https://lastwar-sunrise.github.io/">https://lastwar-sunrise.github.io/</a></p>
+<p>火車報到與操作規則預告，請參閱第二封郵件。</p>`,
+mail2:"第二封：報到與操作規則預告",subject2:"主旨：火車報到與操作規則說明",
+body2:`<p>各位成員好：</p>
+<p>為了讓大家在新制度開始前了解報到方式與火車規則，以下內容提供全體成員參考。新制開始後，凡是獲排火車班次的成員，都請依照以下方式完成報到與操作。</p>
+<p>報到方式：</p>
+<ol><li>請依 R4 私訊提供的日期、班次及個人時區時間，在指定時段內於盟頻主動留言『ready for train』。</li><li>留言後，請確認 R4 已收到訊息並完成指派，才算完成報到。</li><li>回覆私訊或確認收到排班，只代表已讀並確認安排；報到必須在當天指定時段內，於盟頻主動完成。</li><li>如無法依安排出車或需要交換時間，請提前主動告知 R4。R4 不會逐一反覆詢問，請大家留意自己的安排並及時聯絡。</li></ol>
+<p>火車操作：</p>
+<p>開火車前，請確認已設定『VIP乘客』或『守護天使』，並確認骰出的火車分數超過 40,000 分。</p>
+<p>未報到與資格處置：</p>
+<p>未在指定時段完成報到，將取消火車排班資格兩週。</p>
+<p>已完成報到並接受指派，但沒有開火車，或火車分數未達標（未滿 40,000 分），將取消火車排班資格一個月。</p>
+<p>請大家留意自己的排班時間，主動完成報到，並珍惜駕駛火車的資格。</p>`,
+footer:"Sunrisers · Train Schedule and Check-in Rules"
+},
+en:{
+back:"‹‹ Back to Management",title:"Train Schedule and Check-in Rules",desc:"These two emails explain the schedule changes, advance notice, member check-in, and train operating rules.",advance:"Important: A private message sent on Sunday is advance notice for the upcoming week. It does not mean you are expected to drive on that Sunday. Follow the actual driving date in your message.",
+mail1:"Email 1: Schedule Changes and Advance Notice",subject1:"Subject: Train Schedule Changes and Advance Notice",
+body1:`<p>Hello everyone,</p>
+<p>Most members of our alliance have work commitments, and R4 members also have work and personal responsibilities. We cannot always spend extended periods monitoring messages and following up. Since trains changed to two runs per day, coordinating the schedule has required more time. Sometimes R4 needs to contact members more than once and wait for replies before confirming who is available, then adjust the schedule accordingly.</p>
+<p>To help everyone know their schedule in advance and make coordination smoother, the train schedule will change as follows:</p>
+<ul><li>Monday to Friday: Ten members who meet the VS score requirement will be selected by lottery. The two daily train slots will be assigned in draw order.</li><li>Saturday: The two R4 members on duty that week will drive.</li><li>Sunday: MVP #1 and MVP #2 (SVP) will drive.</li></ul>
+<p>This week will be a preview week for the new system. Duty officers will continue to contact members individually each day and confirm the schedule. After this week, we will switch to the new check-in system. Please value the opportunity to drive the train and take this responsibility seriously.</p>
+<p>Once the new system begins, after the lottery is completed each Sunday, the R4 member on duty for the following week will send advance private messages to the 14 members assigned train-driving slots for the upcoming week. Each message will include that member’s driving date, shift, and assigned time in their local time zone. The weekly list will also be posted.</p>
+<p>Please note: The private message sent on Sunday is advance notice for the following week. It does not mean you are expected to drive on the Sunday you receive it. The date listed in your message is your actual driving date. Please reply to confirm you received the schedule. Acknowledging the message does not count as check-in; you must check in during the assigned time on your actual driving date, as explained in the second email.</p>
+<p>For detailed schedule information, please visit our alliance management page: <a href="https://lastwar-sunrise.github.io/">https://lastwar-sunrise.github.io/</a></p>
+<p>Please refer to the second email for the advance notice of train check-in and operating rules.</p>`,
+mail2:"Email 2: Check-in and Operating Rules Advance Notice",subject2:"Subject: Train Check-in and Operating Rules",
+body2:`<p>Hello everyone,</p>
+<p>Before the new system begins, please review the check-in and train operating rules below. This information is for all members. Once the new system starts, every member assigned a train-driving slot must follow these check-in and operating steps.</p>
+<p>Check-in:</p>
+<ol><li>On your assigned date, post “ready for train” in alliance chat during the time listed in your private schedule message. The time will be shown in your local time zone.</li><li>After posting, make sure an R4 has received your message and assigned you the train. Check-in is complete only after the R4 confirms receipt and completes the assignment.</li><li>Replying to the private schedule message only confirms that you received the schedule. It does not count as check-in.</li><li>If you cannot drive at your assigned time or need to swap shifts, contact an R4 in advance. R4s will not repeatedly follow up with each member, so please keep track of your schedule and contact them proactively.</li></ol>
+<p>Train operation:</p>
+<p>Before starting the train, make sure it is set to either “VIP Passenger” or “Guardian Angel.” The train score must be over 40,000.</p>
+<p>No-show and eligibility rules:</p>
+<p>If you do not check in during your assigned time, you will lose train-scheduling eligibility for two weeks.</p>
+<p>If you check in and accept the assignment but do not roll the train, or your train score does not meet the requirement (below 40,000), you will lose train-scheduling eligibility for one month.</p>
+<p>Please keep track of your assigned time, check in proactively, and value the opportunity to drive the train.</p>`,
+footer:"Sunrisers · Train Schedule and Check-in Rules"
+},
+vi:{
+back:"‹‹ Quay lại trung tâm quản lý",title:"Lịch tàu và quy định điểm danh",desc:"Hai email này giải thích thay đổi lịch tàu, thông báo trước, cách điểm danh và quy định vận hành tàu.",advance:"Lưu ý: Tin nhắn riêng gửi vào Chủ nhật là thông báo trước cho lịch của tuần tiếp theo, không có nghĩa bạn phải lái tàu ngay trong Chủ nhật đó. Hãy căn cứ vào ngày lái tàu ghi trong tin nhắn.",
+mail1:"Email 1: Thay đổi lịch và thông báo trước",subject1:"Chủ đề: Thay đổi lịch tàu và thông báo trước",
+body1:`<p>Chào mọi người,</p>
+<p>Phần lớn thành viên liên minh đều có công việc, và các R4 cũng có công việc cùng cuộc sống riêng. R4 không phải lúc nào cũng có thể theo dõi tin nhắn và liên hệ xác nhận trong thời gian dài. Từ khi tàu chuyển sang hai chuyến mỗi ngày, việc sắp xếp lịch cần nhiều thời gian hơn. Đôi khi R4 phải liên hệ nhiều lần và chờ phản hồi mới biết ai có thể lái, sau đó điều chỉnh lịch.</p>
+<p>Để mọi người biết lịch sớm hơn và việc phối hợp thuận tiện hơn, lịch tàu sẽ được điều chỉnh như sau:</p>
+<ul><li>Từ thứ Hai đến thứ Sáu: Bốc thăm 10 thành viên đạt yêu cầu điểm VS. Hai lượt tàu mỗi ngày được sắp theo thứ tự bốc thăm.</li><li>Thứ Bảy: Hai R4 trực trong tuần đó sẽ lái tàu.</li><li>Chủ nhật: MVP #1 và MVP #2 (SVP) sẽ lái tàu.</li></ul>
+<p>Tuần này là tuần thông báo trước cho hệ thống mới. Các R4 trực vẫn sẽ liên hệ và xác nhận với từng người mỗi ngày. Sau khi tuần này kết thúc, chúng ta sẽ chuyển sang quy trình điểm danh mới. Mong mọi người trân trọng cơ hội được lái tàu và thực hiện trách nhiệm này nghiêm túc.</p>
+<p>Sau khi hệ thống mới bắt đầu, mỗi Chủ nhật sau khi hoàn tất bốc thăm, R4 trực tuần kế tiếp sẽ gửi tin nhắn riêng thông báo trước cho 14 thành viên được xếp lịch lái tàu trong tuần tới. Tin nhắn sẽ ghi rõ ngày, lượt và giờ theo múi giờ địa phương của từng người. Danh sách của tuần cũng sẽ được công bố.</p>
+<p>Xin lưu ý: Tin nhắn riêng gửi vào Chủ nhật là thông báo trước cho lịch tuần tiếp theo, không có nghĩa bạn phải lái tàu ngay trong ngày nhận tin. Ngày ghi trong tin nhắn mới là ngày lái tàu thực tế của bạn. Hãy phản hồi để xác nhận đã nhận lịch. Xác nhận tin nhắn không được tính là đã điểm danh; bạn vẫn phải điểm danh trong khung giờ được chỉ định vào đúng ngày lái tàu như hướng dẫn trong email thứ hai.</p>
+<p>Để xem lịch chi tiết, vui lòng truy cập trang nội bộ của liên minh: <a href="https://lastwar-sunrise.github.io/">https://lastwar-sunrise.github.io/</a></p>
+<p>Vui lòng xem email thứ hai để biết trước quy định điểm danh và vận hành tàu.</p>`,
+mail2:"Email 2: Thông báo trước về điểm danh và quy định vận hành",subject2:"Chủ đề: Quy định điểm danh và vận hành tàu",
+body2:`<p>Chào mọi người,</p>
+<p>Trước khi hệ thống mới bắt đầu, vui lòng đọc cách điểm danh và quy định vận hành tàu dưới đây. Nội dung này dành cho toàn thể thành viên. Khi hệ thống mới có hiệu lực, mọi thành viên được xếp lịch lái tàu đều cần thực hiện đúng quy trình.</p>
+<p>Cách điểm danh:</p>
+<ol><li>Vào ngày được xếp lịch, hãy chủ động đăng “ready for train” trong khung giờ ghi trong tin nhắn lịch riêng. Giờ được hiển thị theo múi giờ địa phương của bạn.</li><li>Sau khi đăng, hãy xác nhận R4 đã nhận được tin nhắn và giao tàu cho bạn. Chỉ được tính là đã điểm danh sau khi R4 xác nhận và hoàn tất việc giao tàu.</li><li>Trả lời tin nhắn lịch riêng chỉ xác nhận bạn đã nhận lịch, không được tính là điểm danh.</li><li>Nếu không thể lái vào giờ đã xếp hoặc cần đổi lượt, hãy chủ động báo R4 trước. R4 sẽ không liên tục hỏi từng người, vì vậy hãy theo dõi lịch và chủ động liên hệ.</li></ol>
+<p>Vận hành tàu:</p>
+<p>Trước khi khởi hành, hãy đảm bảo tàu đã được cài “VIP Passenger” hoặc “Guardian Angel”. Điểm tàu cần đạt trên 40.000.</p>
+<p>Vắng mặt và xử lý tư cách:</p>
+<p>Không điểm danh trong khung giờ được chỉ định sẽ bị đình chỉ quyền được xếp lịch lái tàu trong hai tuần.</p>
+<p>Đã điểm danh và nhận giao tàu nhưng không quay tàu, hoặc điểm tàu không đạt yêu cầu (dưới 40.000), sẽ bị đình chỉ quyền được xếp lịch lái tàu trong một tháng.</p>
+<p>Vui lòng theo dõi giờ được xếp lịch, chủ động điểm danh và trân trọng cơ hội được lái tàu.</p>`,
+footer:"Sunrisers · Lịch tàu và quy định điểm danh"
+},
+ja:{
+back:"‹‹ 管理センターへ戻る",title:"列車のスケジュールと報告ルール",desc:"この2通のメールでは、列車担当の変更、事前通知、報告方法、列車の操作ルールを説明します。",advance:"重要：日曜日に届く個別メッセージは翌週の担当を知らせる事前通知です。受信した日曜日に列車を運転するという意味ではありません。メッセージに記載された実際の担当日を確認してください。",
+mail1:"メール1：担当方法の変更と事前通知",subject1:"件名：列車スケジュールの変更と新ルールの事前通知",
+body1:`<p>皆さんへ</p>
+<p>同盟メンバーの多くは普段仕事をしており、R4にも仕事や生活の予定があります。長時間メッセージを確認し、何度も連絡して状況を確認するのは難しい場合があります。列車が1日2便に変更されてから、担当の調整により多くの時間が必要になりました。出発できるか確認するために何度か連絡したり、返信を待ってから予定を調整したりすることがあります。</p>
+<p>皆さんが早めに担当を把握し、調整をスムーズに進められるよう、列車の担当方法を次のように変更します。</p>
+<ul><li>月曜日から金曜日：VSスコアの条件を満たすメンバーから抽選で10名を選び、抽選順に毎日2便の担当を割り当てます。</li><li>土曜日：その週の当番R4 2名が担当します。</li><li>日曜日：MVP #1とMVP #2（SVP）が担当します。</li></ul>
+<p>今週は新制度の予告期間です。今週中は、引き続き当番が毎日一人ずつ連絡して予定を確認します。今週終了後、新しい報告制に切り替わります。列車を担当する資格を大切にし、責任を持って対応してください。</p>
+<p>新制度開始後は、毎週日曜日に抽選が終わった後、翌週の当番R4が、翌週の列車担当に選ばれた14名へ個別に事前通知を送ります。各自の担当日、便、現地時間に換算した指定時刻を知らせ、週間名簿も公開します。</p>
+<p>ご注意ください：日曜日に届く個別メッセージは翌週の担当についての事前通知です。受信した日曜日に列車を運転するという意味ではありません。メッセージに記載された日付が実際の担当日です。受信後は確認の返信をしてください。ただし、受信確認の返信は当日の報告完了を意味しません。実際の担当日に、指定時間内に報告する必要があります。詳しくは2通目のメールをご覧ください。</p>
+<p>詳細なスケジュールは同盟の管理ページをご確認ください：<a href="https://lastwar-sunrise.github.io/">https://lastwar-sunrise.github.io/</a></p>
+<p>報告方法と列車の操作ルールの事前案内は、2通目のメールをご覧ください。</p>`,
+mail2:"メール2：報告方法と操作ルールの事前案内",subject2:"件名：列車の報告方法と操作ルール",
+body2:`<p>皆さんへ</p>
+<p>新制度の開始前に、報告方法と列車の操作ルールをご確認ください。この案内は全メンバー向けです。新制度開始後、列車の担当に選ばれたメンバーは、以下の手順で報告し、列車を操作してください。</p>
+<p>報告方法：</p>
+<ol><li>担当日に、個別のスケジュールメッセージに記載された時間内に、同盟チャットで『ready for train』と自分から投稿してください。時刻は各自の現地時間で表示されます。</li><li>投稿後、R4がメッセージを確認し、列車を割り当てたことを確認してください。R4が受信を確認し、割り当てを完了して初めて報告完了となります。</li><li>個別のスケジュールメッセージへの返信は、予定を受け取った確認にすぎず、当日の報告にはなりません。</li><li>指定時刻に運転できない場合や便の交換が必要な場合は、事前にR4へ連絡してください。R4から何度も個別に確認することはありません。各自で予定を確認し、自分から連絡してください。</li></ol>
+<p>列車の操作：</p>
+<p>出発前に『VIP Passenger』または『Guardian Angel』が設定されていることを確認してください。列車のスコアは40,000を超える必要があります。</p>
+<p>未報告と資格停止：</p>
+<p>指定時間内に報告しなかった場合、列車担当の資格を2週間停止します。</p>
+<p>報告して列車の割り当てを受けたにもかかわらず運転しなかった場合、またはスコアが基準に達しなかった場合（40,000未満）、列車担当の資格を1か月停止します。</p>
+<p>指定時間を確認し、自分から報告して、列車担当の資格を大切にしてください。</p>`,
+footer:"Sunrisers · 列車のスケジュールと報告ルール"
+}
+};
+const ids=["back","pageTitle","pageDesc","advanceNote","mail1Title","subject1","mail2Title","subject2","footer"];
+function setLanguage(language){const key=content[language]?language:"en";const t=content[key];document.documentElement.lang=key;document.getElementById("lang").value=key;localStorage.setItem("sunriseLanguage",key);localStorage.setItem("sunriseLanguageChosen","1");document.getElementById("back").textContent=t.back;document.getElementById("pageTitle").textContent=t.title;document.getElementById("pageDesc").textContent=t.desc;document.getElementById("advanceNote").textContent=t.advance;document.getElementById("mail1Title").textContent=t.mail1;document.getElementById("subject1").textContent=t.subject1;document.getElementById("body1").innerHTML=t.body1;document.getElementById("mail2Title").textContent=t.mail2;document.getElementById("subject2").textContent=t.subject2;document.getElementById("body2").innerHTML=t.body2;document.getElementById("footer").textContent=t.footer;}
+const saved=localStorage.getItem("sunriseLanguage");setLanguage(content[saved]?saved:"en");document.getElementById("lang").addEventListener("change",function(){setLanguage(this.value);});
+})();
+</script></body></html>
