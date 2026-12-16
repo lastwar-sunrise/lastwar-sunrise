@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script src="shared/locale-pack.js?v=20261216-2"></script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#e58a4f"><title>Train Schedule and Check-in Rules | Sunrisers</title>
 <link rel="stylesheet" href="sunrise-back.css?v=20261214-3">
@@ -26,6 +26,7 @@ body{margin:0;background:linear-gradient(180deg,#fff8ee 0,#fffdf9 72%);color:var
 <section class="email"><h2 id="mail2Title"></h2><p class="subject" id="subject2"></p><div id="body2"></div></section>
 <div class="footer" id="footer"></div>
 </main>
+<script src="shared/locale-rules.js?v=20261216-2"></script>
 <script>
 (function(){
 const content={
@@ -130,6 +131,8 @@ body2:`<p>皆さんへ</p>
 footer:"Sunrisers · 列車のスケジュールと報告ルール"
 }
 };
+Object.assign(content,window.SunriseRuleLocales);
+SunriseLocale.fillSelect(document.getElementById("lang"));
 const ids=["back","pageTitle","pageDesc","advanceNote","mail1Title","subject1","mail2Title","subject2","footer"];
 function setLanguage(language){const key=content[language]?language:"en";const t=content[key];document.documentElement.lang=key;document.getElementById("lang").value=key;localStorage.setItem("sunriseLanguage",key);localStorage.setItem("sunriseLanguageChosen","1");document.getElementById("back").textContent=t.back;document.getElementById("pageTitle").textContent=t.title;document.getElementById("pageDesc").textContent=t.desc;document.getElementById("advanceNote").textContent=t.advance;document.getElementById("mail1Title").textContent=t.mail1;document.getElementById("subject1").textContent=t.subject1;document.getElementById("body1").innerHTML=t.body1;document.getElementById("mail2Title").textContent=t.mail2;document.getElementById("subject2").textContent=t.subject2;document.getElementById("body2").innerHTML=t.body2;document.getElementById("footer").textContent=t.footer;}
 const saved=localStorage.getItem("sunriseLanguage");setLanguage(content[saved]?saved:"en");document.getElementById("lang").addEventListener("change",function(){setLanguage(this.value);});

@@ -595,6 +595,10 @@ train:{...SunriseTranslations.en.translation.train,pageTitle:"Sunrise 列車資�
 
 Object.assign(SunriseTranslations.ja.translation,{sunV2:{back:"← 管理画面に戻る",settings:"当番設定",internal:"🏠 Sunrise 内部",duty:"当番：",train:"列車担当：",zoneTitle:"🔴 レッドスター戦区情報",strategyTitle:"📅 7日間戦略",noDuty:"未設定"}});
 
+SunriseSupportedLanguages.push(...window.SunriseLocale.extra);
+for (const lang of window.SunriseLocale.extra) {
+    SunriseTranslations[lang] = {translation: window.SunriseLocale.component("shared", lang)};
+}
 let SunriseI18nReady = false;
 let SunriseTranslationObserver = null;
 

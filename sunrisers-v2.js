@@ -9,6 +9,7 @@ const V2Text = {
     ja: {period:"期間",zone:"戦区",red:"🔴 レッドスターの秘密任務",yes:"任務あり",no:"なし",today:"本日の任務を派遣",saved:"保存済み任務を派遣",save:"土曜日まで保存",dispatchAll:"土曜日に利用可能な任務をまとめて派遣（当日分を含む）",dispatchSaved:"土曜日に保存済み任務を派遣（あれば）",missionRule:"秘密任務は最大3件まで保存できます。日曜から金曜までは保存し、土曜日に利用可能な任務をまとめて派遣してください（最大3件）。",truck:"🚚 トラック",ur:"URのみ",ssr:"SSR優先、その後UR",event:"✨ イベント",zombie:"🧟 ゾンビ襲来",boss:"👹 暴走ボス",vanguard:"👨‍🏫 ヴァンガード",doomsday:"🌋 ドゥームズデイ",none:"大型イベントなし",drill:"⚔️ 同盟演習",note:"📝 メモ",exp:"遠征を完了",shop:"ショップ商品を購入",radar:"レーダー任務を保存",mine:"翌日11時まで夜間採掘",on:"シールド ON（JST 11:00）",off:"シールド OFF（JST 11:00）",noDuty:"未設定"}
 };
 
+for (const l of SunriseLocale.extra) V2Text[l]=SunriseLocale.component("schedule",l);
 function GetV2Language(){return window.i18next&&i18next.language?i18next.language:"zh-TW";}
 function GetV2Text(){return V2Text[GetV2Language()]||V2Text.en;}
 function GetTaiwanNow(){const now=new Date();return new Date(now.getTime()+now.getTimezoneOffset()*60000+8*3600000);}

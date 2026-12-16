@@ -10,7 +10,7 @@
 
     function lang(){
         const value=(window.i18next&&i18next.language)||localStorage.getItem("sunriseLanguage")||"en";
-        return value==="zh-TW"||value==="vi"||value==="ja"?value:"en";
+        return SunriseLocale.languages[value]?value:"en";
     }
 
     function t(key){
@@ -20,7 +20,7 @@
             vi:{show:"＋ Hiện danh sách thành viên",hide:"－ Ẩn danh sách thành viên",chooseWeek:"Vui lòng chọn ngày bắt đầu tuần.",loading:"Đang tải…",load:"Tải tuần",missing:"Tuần này chưa có dữ liệu quay. Đăng nhập R4 để tạo tuần mới.",editable:"Đã tải tuần. Bạn có thể chỉnh sửa danh sách đủ điều kiện.",completed:"Tuần này đã hoàn tất quay chính thức.",readonly:"Đã tải tuần. Đăng nhập R4 để chỉnh sửa.",loadFailed:"Tải tuần thất bại: ",signing:"Đang đăng nhập…",signIn:"Đăng nhập",saving:"Đang lưu…",save:"Lưu danh sách đủ điều kiện",drawing:"Đang quay…",draw:"Quay chính thức",reloading:"Đang tải lại…",reload:"Tải lại thành viên"},
             ja:{show:"＋ メンバー一覧を表示",hide:"－ メンバー一覧を隠す",chooseWeek:"週の開始日を選択してください。",loading:"読み込み中…",load:"週を読み込む",missing:"この週の抽選データはまだありません。R4でログインすると新しい週を作成できます。",editable:"週を読み込みました。資格者リストを編集できます。",completed:"この週の正式抽選は完了しています。",readonly:"週を読み込みました。変更するにはR4でログインしてください。",loadFailed:"週の読み込み失敗：",signing:"ログイン中…",signIn:"ログイン",saving:"保存中…",save:"資格者リストを保存",drawing:"抽選中…",draw:"正式抽選",reloading:"再読み込み中…",reload:"メンバー再読み込み"}
         };
-        return texts[lang()][key];
+        return (SunriseLocale.component("trainBehavior",lang()) || texts[lang()] || texts.en)[key];
     }
 
     function formatDate(date){

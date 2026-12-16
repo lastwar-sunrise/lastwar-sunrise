@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="theme-color" content="#e58a4f"><link rel="manifest" href="manifest.json?v=20261213-2">
+<head><script src="shared/locale-pack.js?v=20261216-2"></script><meta name="theme-color" content="#e58a4f"><link rel="manifest" href="manifest.json?v=20261213-2">
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Sunrisers Dashboard V5</title>
 <script>
 (async function(){
   try{
-    const response=await fetch('sunrisers-v4.html?v=20261025-0101',{cache:'no-store'});
+    const response=await fetch('sunrisers-v4.html?v=20261216-2',{cache:'no-store'});
     let html=await response.text();
     const activityLink='<a class="quick-link" href="activity-settings-v1.html"><span class="icon">◆</span><strong data-dashboard-i18n="activitySettingsLink">Activity Settings</strong><span data-dashboard-i18n="activitySettingsHint">templates & announcements</span></a>';
     html=html.replace('</nav>',activityLink+'</nav>');

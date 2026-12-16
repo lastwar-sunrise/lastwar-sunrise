@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="theme-color" content="#e58a4f"><link rel="manifest" href="../manifest.json?v=20261213-2">
+<head><script src="../shared/locale-pack.js?v=20261216-2"></script><script src="../shared/locale-static.js?v=20261216-2"></script><meta name="theme-color" content="#e58a4f"><link rel="manifest" href="../manifest.json?v=20261213-2">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title data-i18n="train.pageTitle">Sunrise Train Qualification Draw</title>
@@ -11,8 +11,8 @@
     <div class="topbar">
         <a class="back-link sunrise-back-link" href="../" data-i18n="train.backHome">← Back to Management Center</a>
         <div class="topbar-center">
-            <p class="topbar-title">Sunrise Operations</p>
-            <p class="topbar-subtitle">Train Qualification</p>
+            <p class="topbar-title"><span translate="no" data-sunrise-static="54">Sunrise Operations</span></p>
+            <p class="topbar-subtitle"><span translate="no" data-sunrise-static="56">Train Qualification</span></p>
         </div>
         <div class="topbar-actions">
             <div id="loginStatus" class="login-status" data-i18n="train.notLoggedIn">Not signed in</div>
@@ -29,14 +29,14 @@
 
     <section class="hero">
         <div class="hero-main">
-            <div class="hero-kicker">Sunrise Alliance</div>
+            <div class="hero-kicker"><span translate="no" data-sunrise-static="1">Sunrise Alliance</span></div>
             <h1 data-i18n="train.title">🚂 Sunrise Train Qualification Draw</h1>
             <p data-i18n="train.subtitle">The R4 officer on duty selects eligible members and conducts the official draw</p>
         </div>
         <aside class="hero-side">
-            <span class="hero-side-label">Workflow</span>
-            <strong>Set week → Select members → Preview → Draw</strong>
-            <span class="hero-side-note">A compact workflow designed for mobile-first weekly operations.</span>
+            <span class="hero-side-label"><span translate="no" data-sunrise-static="57">Workflow</span></span>
+            <strong><span translate="no" data-sunrise-static="58">Set week → Select members → Preview → Draw</span></strong>
+            <span class="hero-side-note"><span translate="no" data-sunrise-static="59">A compact workflow designed for mobile-first weekly operations.</span></span>
         </aside>
     </section>
 
@@ -47,8 +47,8 @@
                     <div><h2><span class="step-badge">1</span><span data-i18n="train.loginTitle">R4 Sign In</span></h2></div>
                 </div>
                 <div id="loginForm" class="login-form">
-                    <label><span data-i18n="train.account">Account</span><input id="emailInput" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Example: kindsun" data-i18n-placeholder="train.accountPlaceholder"></label>
-                    <label><span data-i18n="train.password">Password</span><input id="passwordInput" type="password" autocomplete="current-password" placeholder="Enter your password" data-i18n-placeholder="train.passwordPlaceholder"></label>
+                    <label><span data-i18n="train.account">Account</span><input id="emailInput" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Example: kindsun" data-i18n-placeholder="train.accountPlaceholder" data-sunrise-placeholder="5"></label>
+                    <label><span data-i18n="train.password">Password</span><input id="passwordInput" type="password" autocomplete="current-password" placeholder="Enter your password" data-i18n-placeholder="train.passwordPlaceholder" data-sunrise-placeholder="7"></label>
                     <button id="loginButton" type="button" data-i18n="train.login">Sign In</button>
                 </div>
                 <div id="logoutArea" class="hidden"><button id="logoutButton" type="button" class="secondary-button" data-i18n="train.logout">Sign Out</button></div>
@@ -66,7 +66,7 @@
                     <button id="saveWeekButton" type="button" class="secondary-button" data-i18n="train.saveEligibility">Save Weekly Eligibility</button>
                 </div>
                 <p id="weekMessage" class="message"></p>
-                <div class="summary"><span data-i18n="train.currentWeek">Current week:</span> <strong id="currentWeekText">Not loaded</strong><span class="separator">｜</span><span data-i18n="train.status">Status:</span> <strong id="currentWeekStatus">－</strong></div>
+                <div class="summary"><span data-i18n="train.currentWeek">Current week:</span> <strong id="currentWeekText"><span translate="no" data-sunrise-static="11">Not loaded</span></strong><span class="separator">｜</span><span data-i18n="train.status">Status:</span> <strong id="currentWeekStatus">－</strong></div>
             </section>
 
             <section class="card">
@@ -75,7 +75,7 @@
                     <button id="reloadButton" type="button" class="secondary-button" data-i18n="train.reloadMembers">Reload Members</button>
                 </div>
                 <div class="toolbar">
-                    <input id="searchInput" type="search" placeholder="Search member name" data-i18n-placeholder="train.searchPlaceholder">
+                    <input id="searchInput" type="search" placeholder="Search member name" data-i18n-placeholder="train.searchPlaceholder" data-sunrise-placeholder="13">
                     <button id="selectAllButton" type="button" data-i18n="train.selectAll">Select All</button>
                     <button id="clearAllButton" type="button" class="secondary-button" data-i18n="train.clearAll">Clear All</button>
                 </div>
@@ -120,8 +120,8 @@
 </main>
 <footer data-i18n="train.footer">Sunrise Alliance</footer>
 <script src="https://cdn.jsdelivr.net/npm/i18next@26/i18next.min.js"></script>
-<script src="../shared/language-ui.js?v=20261213-2"></script>
-<script src="../shared/i18n.js?v=20261025-0101"></script>
+<script src="../shared/language-ui.js?v=20261216-2"></script>
+<script src="../shared/i18n.js?v=20261216-2"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script>
 <script src="../shared/auth-helper.js"></script>

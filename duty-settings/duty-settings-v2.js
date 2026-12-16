@@ -8,6 +8,7 @@
         ja:{button:"時刻変換",title:"お知らせ用時刻変換",time:"時刻（UTC+8）",copy:"時刻テキストをコピー",copied:"コピーしました",note:"UTC+8 のイベント時刻を選ぶと、ゲームのお知らせに貼れる時刻表を自動生成します。"}
     };
 
+    for (const l of SunriseLocale.extra) Text[l]=SunriseLocale.component("converter",l);
     function Lang(){
         const l=(window.i18next&&i18next.language)||localStorage.getItem("sunriseLanguage")||"en";
         return Text[l]?l:"en";

@@ -110,7 +110,7 @@ function PopulateTimeZones(selected) {
     CountryInput.innerHTML = "";
     const unset = document.createElement("option");
     unset.value = "";
-    unset.textContent = "選擇國家／地區";
+    unset.textContent = SunriseTimeZones.label("選擇國家／地區");
     CountryInput.appendChild(unset);
     let selectedCountry = TimeZoneCountries.find(function (country) {
         return country.zones.some(function (zone) { return zone.value === selected; });
@@ -121,14 +121,14 @@ function PopulateTimeZones(selected) {
         selectedCountry = { code:"__saved", name:"其他（保留原時區）", zones:[{ name:selected, value:selected }] };
         const savedOption = document.createElement("option");
         savedOption.value = selectedCountry.code;
-        savedOption.textContent = selectedCountry.name;
+        savedOption.textContent = SunriseTimeZones.label(selectedCountry.name);
         CountryInput.appendChild(savedOption);
         CountryInput.value = selectedCountry.code;
     }
     TimeZoneCountries.forEach(function (country) {
         const option = document.createElement("option");
         option.value = country.code;
-        option.textContent = country.name;
+        option.textContent = SunriseTimeZones.country(country.code, country.name);
         CountryInput.appendChild(option);
     });
     if (selectedCountry && selectedCountry.code !== "__saved") CountryInput.value = selectedCountry.code;
@@ -148,10 +148,10 @@ function PopulateTimeZoneRegions(country, selected) {
         return;
     }
     TimeZoneRegionField.classList.remove("hidden");
-    country.zones.forEach(function (zone) {
+    country.zones.forEach(function (zone, index) {
         const option = document.createElement("option");
         option.value = zone.value;
-        option.textContent = zone.name;
+        option.textContent = SunriseTimeZones.city(zone, index);
         RegionInput.appendChild(option);
     });
     RegionInput.value = country.zones.some(function (zone) { return zone.value === selected; }) ? selected : country.zones[0].value;
@@ -902,3 +902,5 @@ function GetErrorMessage(error) {
 
     return String(error);
 }
+
+document.addEventListener("sunriseLanguageChanged",function(){if(typeof TimeZoneInput!=="undefined")PopulateTimeZones(TimeZoneInput.value||"");});

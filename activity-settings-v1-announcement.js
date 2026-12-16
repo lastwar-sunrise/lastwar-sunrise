@@ -12,7 +12,13 @@ BuildAnnouncement=function(){
     let noteTitle="";
     let closing="";
 
-    if(lang==="zh-TW"){
+    const localized=window.SunriseAnnouncementLocales[lang];
+    if(localized){
+        intro=localized[0].replace("{name}",name);
+        timeTitle="■ "+localized[1];
+        noteTitle="■ "+localized[2];
+        closing="※ "+localized[3];
+    }else if(lang==="zh-TW"){
         intro="Sunrisers，下一場 "+name+" 準備開始啦。大家有空的話一起來參加，活動時間如下：";
         timeTitle="■ 活動時間";
         noteTitle="■ 注意事項";

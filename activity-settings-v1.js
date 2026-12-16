@@ -34,10 +34,19 @@ const UI={
 
 UI.ja={title:"イベント告知設定",intro:"R4 / admin 専用。イベントごとに前回のテンプレートを保存し、次回そのまま再利用できます。",login:"R4 / Admin ログイン",logout:"ログアウト",account:"アカウント",password:"パスワード",locked:"R4 / admin アカウントでログインするとイベント設定を利用できます。",ready:"編集可能",noPermission:"このアカウントには R4 / admin 権限がありません。",event:"イベント",customName:"カスタムイベント名",level:"レベル / ステージ",time:"時刻（UTC+8）",notes:"注意事項",language:"告知言語",save:"テンプレート保存",copy:"告知をコピー",saved:"テンプレートを保存しました。",loaded:"前回保存したテンプレートを読み込みました。",defaulted:"保存済みテンプレートがないため、初期値を読み込みました。",saveFail:"保存失敗：",loginFail:"ログイン失敗：",announcement:"告知プレビュー",timezones:"自動時差換算",count:"文字",tooLong:"告知が500文字の上限を超えています。",copied:"告知をコピーしました。",copyFail:"コピーに失敗しました。手動でコピーしてください。",source:"初期プリセットはS4以降もよく使われる同盟・定期イベントを基にしています。R4が自由に調整できます。"};
 
+for (const l of SunriseLocale.extra) {
+  UI[l]=SunriseLocale.component("activity",l);
+  for (const [key,event] of Object.entries(Events)) {
+    for (const field of ["name","notes"]) {
+      const values=SunriseLocale.component("event_"+key+"_"+field,l);
+      if (event[field] && values) event[field][l]=values;
+    }
+  }
+}
 function Lang(){const l=(window.i18next&&i18next.language)||localStorage.getItem("sunriseLanguage")||"en";return UI[l]?l:"en";}
 function T(k){return UI[Lang()][k]||UI.en[k]||k;}
 function EventName(key,lang){const e=Events[key]||Events.custom;return e.name[lang]||e.name.en;}
-function ApplyUi(){document.documentElement.lang=Lang();document.querySelectorAll("[data-act-i18n]").forEach(el=>{const k=el.dataset.actI18n;el.textContent=T(k);});document.querySelectorAll("[data-act-placeholder]").forEach(el=>{el.placeholder=T(el.dataset.actPlaceholder);});RenderEventOptions();UpdateAuthUi();RenderAnnouncement();}
+function ApplyUi(){SunriseLocale.fillSelect($("announcementLanguage"));document.documentElement.lang=Lang();document.querySelectorAll("[data-act-i18n]").forEach(el=>{const k=el.dataset.actI18n;el.textContent=T(k);});document.querySelectorAll("[data-act-placeholder]").forEach(el=>{el.placeholder=T(el.dataset.actPlaceholder);});RenderEventOptions();UpdateAuthUi();RenderAnnouncement();}
 function RenderEventOptions(){const sel=$("eventSelect"),value=sel.value||"alliance_exercise";sel.innerHTML="";Object.keys(Events).forEach(key=>{const o=document.createElement("option");o.value=key;o.textContent=EventName(key,Lang());sel.appendChild(o);});sel.value=Events[value]?value:"alliance_exercise";}
 function SetStatus(text,type){const el=$("status");el.textContent=text||"";el.className="status"+(type?" "+type:"");}
 async function LoadProfile(){CurrentUser=null;CurrentProfile=null;CanEdit=false;const s=await ActivityDb.auth.getSession();CurrentUser=s.data.session?s.data.session.user:null;if(CurrentUser){const r=await ActivityDb.from("profiles").select("role").eq("id",CurrentUser.id).maybeSingle();CurrentProfile=r.data||null;const role=String(CurrentProfile&&CurrentProfile.role||"").toLowerCase();CanEdit=role==="r4"||role==="admin";}UpdateAuthUi();if(CanEdit)await LoadTemplate();}

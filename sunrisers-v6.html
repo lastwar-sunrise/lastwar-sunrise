@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="theme-color" content="#e58a4f"><link rel="manifest" href="manifest.json?v=20261213-2">
+<head><script src="shared/locale-pack.js?v=20261216-2"></script><meta name="theme-color" content="#e58a4f"><link rel="manifest" href="manifest.json?v=20261213-2">
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Sunrisers Dashboard V6 Preview</title>
 <script>
 (async function(){
   try{
-    const response=await fetch('new_sunrisers.html?v=20261031-guide-v1',{cache:'no-store'});
+    const response=await fetch('new_sunrisers.html?v=20261216-2',{cache:'no-store'});
     let html=await response.text();
     const guideLink='<a class="quick-link" href="guide/guide-v1.html"><span class="icon">📖</span><strong data-dashboard-i18n="guideLink">Game Guides</strong><span data-dashboard-i18n="guideHint">systems & play guides</span></a>';
     html=html.replace('</nav>',guideLink+'</nav>');
